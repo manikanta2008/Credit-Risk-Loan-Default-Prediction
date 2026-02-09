@@ -1,0 +1,1201 @@
+ApplicantIncome,CoapplicantIncome,LoanAmount,LoanTerm,CreditHistory,EmploymentType,Education,Age,MaritalStatus,PropertyArea,ExistingEMIs,LoanStatus
+136958,45648,70074,180,0,Self-Employed,Not Graduate,45,Married,Urban,4,Default
+146932,9516,271796,360,1,Self-Employed,Not Graduate,55,Single,Rural,2,Non-Default
+118694,2396,117843,300,1,Business,Not Graduate,59,Single,Urban,2,Non-Default
+134879,19129,89901,120,0,Self-Employed,Not Graduate,27,Married,Semiurban,2,Default
+125268,1591,323349,360,1,Salaried,Graduate,58,Single,Semiurban,2,Non-Default
+69886,11303,498877,180,1,Self-Employed,Not Graduate,52,Married,Urban,1,Default
+102498,30561,436805,300,0,Self-Employed,Not Graduate,23,Married,Semiurban,2,Default
+127727,71719,318050,360,1,Salaried,Not Graduate,59,Single,Semiurban,2,Non-Default
+141324,7314,445807,300,1,Self-Employed,Graduate,57,Single,Urban,1,Default
+31023,19623,437720,300,0,Self-Employed,Not Graduate,42,Married,Semiurban,2,Default
+56090,67675,112987,180,0,Business,Not Graduate,28,Married,Rural,4,Default
+82221,65082,392829,240,1,Self-Employed,Not Graduate,37,Married,Semiurban,4,Non-Default
+79820,33130,422598,360,1,Self-Employed,Graduate,47,Married,Urban,3,Default
+15769,51756,417631,180,1,Salaried,Graduate,53,Married,Rural,4,Default
+74735,26292,104400,300,1,Business,Not Graduate,37,Single,Rural,0,Non-Default
+79925,69274,206222,180,1,Business,Graduate,62,Married,Semiurban,0,Non-Default
+20311,2469,81852,240,1,Business,Not Graduate,32,Married,Rural,0,Default
+118355,53947,486086,360,1,Self-Employed,Graduate,47,Married,Urban,1,Default
+100305,22534,364900,240,1,Business,Not Graduate,28,Single,Rural,4,Non-Default
+145608,63620,427501,120,1,Salaried,Graduate,43,Single,Semiurban,0,Default
+99478,48874,169052,360,0,Business,Not Graduate,62,Married,Semiurban,3,Default
+137537,49708,106481,240,0,Salaried,Not Graduate,49,Married,Rural,1,Default
+145523,74553,313427,300,1,Business,Graduate,40,Single,Urban,3,Non-Default
+17747,68344,83691,360,1,Business,Not Graduate,36,Single,Urban,4,Default
+138855,49138,444341,360,1,Salaried,Not Graduate,37,Single,Semiurban,2,Default
+80725,54302,248137,180,1,Business,Not Graduate,36,Single,Semiurban,3,Non-Default
+144981,47638,76170,300,1,Business,Not Graduate,39,Married,Urban,2,Non-Default
+99654,78249,58438,120,1,Business,Graduate,28,Single,Rural,1,Non-Default
+134346,2719,332239,240,1,Self-Employed,Not Graduate,58,Married,Rural,3,Non-Default
+82435,22890,197226,180,1,Salaried,Graduate,58,Married,Rural,3,Non-Default
+71886,77236,451220,240,1,Business,Graduate,49,Single,Rural,1,Default
+81803,36509,321896,120,1,Salaried,Graduate,61,Single,Urban,1,Non-Default
+46551,42534,105426,120,1,Salaried,Graduate,56,Single,Semiurban,0,Non-Default
+131216,18787,289968,360,1,Salaried,Not Graduate,46,Single,Semiurban,4,Non-Default
+26394,48845,338963,120,1,Business,Not Graduate,51,Married,Rural,3,Default
+84092,57932,404195,240,1,Business,Graduate,64,Married,Urban,3,Default
+18890,33062,205289,300,1,Salaried,Not Graduate,32,Married,Urban,1,Default
+56606,75713,311501,300,0,Self-Employed,Graduate,37,Single,Rural,1,Default
+102313,60461,269780,360,1,Salaried,Not Graduate,35,Married,Rural,4,Non-Default
+23792,75418,345138,240,1,Self-Employed,Not Graduate,29,Single,Rural,1,Default
+83148,66672,196108,240,1,Salaried,Not Graduate,59,Married,Semiurban,2,Non-Default
+139243,34832,258347,120,1,Salaried,Graduate,62,Single,Rural,2,Non-Default
+135174,31966,147756,240,1,Salaried,Graduate,32,Married,Semiurban,2,Non-Default
+139358,72545,492632,180,1,Business,Not Graduate,52,Married,Urban,2,Default
+63555,12987,452803,120,1,Self-Employed,Graduate,45,Single,Urban,4,Default
+32159,37311,145665,180,1,Self-Employed,Graduate,59,Married,Semiurban,3,Non-Default
+125510,31575,181717,360,1,Salaried,Not Graduate,38,Married,Semiurban,2,Non-Default
+121530,63852,212002,300,1,Business,Graduate,35,Single,Semiurban,1,Non-Default
+95077,1007,311691,360,1,Business,Not Graduate,52,Single,Semiurban,2,Non-Default
+50920,70981,131835,300,0,Self-Employed,Not Graduate,26,Single,Rural,4,Default
+34457,76242,172232,360,1,Business,Not Graduate,64,Single,Urban,1,Non-Default
+93953,47517,473306,240,1,Self-Employed,Graduate,63,Single,Rural,2,Default
+67995,29257,268561,180,1,Self-Employed,Not Graduate,55,Married,Semiurban,3,Non-Default
+24692,42207,495358,300,0,Self-Employed,Not Graduate,54,Single,Rural,1,Default
+52065,13281,293051,120,1,Business,Graduate,58,Married,Rural,1,Non-Default
+114299,61246,207547,180,1,Self-Employed,Graduate,25,Married,Urban,3,Non-Default
+26534,1435,462104,120,0,Self-Employed,Graduate,38,Single,Rural,1,Default
+55397,26660,93732,180,1,Salaried,Graduate,36,Married,Urban,2,Non-Default
+106387,5084,262695,180,1,Self-Employed,Not Graduate,28,Married,Semiurban,1,Non-Default
+16016,13507,358449,360,1,Self-Employed,Graduate,45,Single,Rural,2,Default
+70591,72595,227109,300,1,Salaried,Graduate,52,Married,Semiurban,3,Non-Default
+38247,45539,59346,300,0,Salaried,Graduate,46,Single,Urban,0,Default
+39300,7491,312731,180,1,Business,Graduate,42,Single,Semiurban,3,Non-Default
+97798,50192,62763,240,0,Self-Employed,Not Graduate,51,Single,Semiurban,2,Default
+24268,63888,240237,240,1,Business,Graduate,63,Married,Urban,4,Default
+101807,73609,288553,120,1,Business,Not Graduate,30,Married,Semiurban,3,Non-Default
+27185,9077,381759,120,1,Salaried,Graduate,32,Married,Semiurban,4,Default
+53044,20953,479332,360,0,Business,Not Graduate,48,Married,Semiurban,4,Default
+66214,76919,170987,180,1,Self-Employed,Not Graduate,26,Single,Rural,2,Non-Default
+129752,67889,266823,120,1,Salaried,Graduate,40,Married,Semiurban,2,Non-Default
+63984,23821,141353,120,1,Self-Employed,Not Graduate,25,Single,Urban,0,Non-Default
+55774,37567,271373,180,1,Self-Employed,Graduate,43,Married,Rural,1,Non-Default
+17568,24860,407792,360,1,Salaried,Not Graduate,29,Married,Rural,3,Default
+135151,21195,75556,120,1,Self-Employed,Not Graduate,49,Married,Urban,2,Non-Default
+148767,77475,371186,360,1,Salaried,Not Graduate,36,Married,Semiurban,3,Non-Default
+139375,21427,68099,300,1,Self-Employed,Graduate,42,Married,Rural,4,Non-Default
+54504,27083,421233,360,0,Salaried,Not Graduate,28,Single,Rural,1,Default
+28986,57372,226168,240,1,Business,Graduate,40,Married,Rural,0,Default
+76858,44064,253058,240,1,Self-Employed,Not Graduate,34,Married,Semiurban,3,Non-Default
+144312,7813,194302,360,1,Salaried,Not Graduate,59,Married,Rural,1,Non-Default
+27666,31598,472225,240,1,Self-Employed,Not Graduate,57,Married,Urban,0,Default
+53660,27082,252041,300,0,Self-Employed,Not Graduate,54,Single,Semiurban,3,Default
+149633,29241,83866,180,1,Self-Employed,Not Graduate,31,Married,Urban,1,Non-Default
+41854,44569,155400,240,0,Salaried,Not Graduate,60,Single,Urban,2,Default
+79505,11745,396390,240,0,Business,Graduate,53,Married,Rural,3,Default
+119488,26029,389119,360,1,Business,Graduate,51,Single,Rural,1,Non-Default
+37662,13025,485071,300,0,Business,Graduate,64,Single,Rural,0,Default
+23392,14288,393701,180,1,Salaried,Not Graduate,54,Single,Urban,1,Default
+45535,6540,187488,360,0,Business,Graduate,27,Single,Semiurban,2,Default
+128569,68878,122516,360,1,Salaried,Not Graduate,43,Single,Rural,3,Non-Default
+67256,41846,236987,300,1,Self-Employed,Graduate,27,Married,Rural,3,Non-Default
+104135,75932,461274,180,1,Self-Employed,Graduate,45,Single,Urban,3,Default
+142478,17482,483934,300,1,Business,Not Graduate,23,Married,Semiurban,2,Default
+50222,23411,344746,180,1,Salaried,Not Graduate,58,Single,Urban,0,Non-Default
+92373,50975,239139,300,1,Self-Employed,Graduate,40,Single,Rural,3,Non-Default
+138684,60545,208588,360,1,Salaried,Graduate,54,Married,Urban,0,Non-Default
+25965,78797,179295,360,1,Salaried,Graduate,64,Single,Rural,1,Default
+39538,52307,137969,120,1,Self-Employed,Graduate,64,Single,Semiurban,0,Non-Default
+123066,3093,182161,240,1,Salaried,Not Graduate,50,Single,Urban,0,Non-Default
+128252,77258,480562,300,1,Self-Employed,Graduate,37,Single,Rural,3,Default
+113806,22042,255735,120,1,Self-Employed,Not Graduate,30,Married,Rural,4,Non-Default
+125989,52930,191559,240,1,Self-Employed,Not Graduate,55,Single,Rural,4,Non-Default
+105982,44413,312299,300,1,Salaried,Graduate,40,Single,Rural,2,Non-Default
+136626,33756,173950,180,1,Self-Employed,Not Graduate,38,Married,Urban,2,Non-Default
+134176,53268,379638,240,1,Salaried,Graduate,64,Married,Rural,4,Non-Default
+146278,39214,126229,360,1,Self-Employed,Not Graduate,47,Single,Urban,1,Non-Default
+137409,28602,154648,120,1,Self-Employed,Not Graduate,56,Single,Rural,3,Non-Default
+38419,53331,88547,240,1,Business,Graduate,43,Married,Urban,3,Non-Default
+65015,48901,78795,240,0,Business,Not Graduate,52,Single,Urban,1,Default
+137096,63416,236368,360,1,Business,Not Graduate,30,Married,Rural,1,Non-Default
+122059,32196,71447,300,1,Salaried,Graduate,31,Single,Rural,4,Non-Default
+125687,5626,217670,180,1,Salaried,Not Graduate,58,Married,Rural,2,Non-Default
+102939,7424,485030,360,1,Self-Employed,Not Graduate,26,Married,Rural,1,Default
+120878,12857,271823,180,1,Self-Employed,Graduate,61,Married,Semiurban,2,Non-Default
+77623,19982,306190,300,1,Self-Employed,Graduate,54,Single,Rural,0,Non-Default
+90450,76961,256402,240,1,Self-Employed,Not Graduate,56,Single,Rural,3,Non-Default
+108426,1980,302419,180,1,Salaried,Not Graduate,57,Single,Rural,4,Non-Default
+132845,48290,279817,120,1,Self-Employed,Not Graduate,37,Single,Urban,3,Non-Default
+58585,26431,400104,120,1,Self-Employed,Graduate,60,Married,Rural,4,Default
+124225,26385,375422,360,1,Business,Not Graduate,60,Married,Urban,0,Non-Default
+79044,38158,105077,300,1,Self-Employed,Not Graduate,32,Married,Urban,3,Non-Default
+124556,23019,162782,360,1,Self-Employed,Not Graduate,41,Single,Urban,0,Non-Default
+17693,18639,152932,360,0,Self-Employed,Not Graduate,60,Single,Urban,4,Default
+110259,21563,452744,360,1,Salaried,Not Graduate,39,Single,Semiurban,1,Default
+40939,39341,493316,120,0,Business,Not Graduate,23,Married,Rural,3,Default
+33047,5776,422013,120,1,Self-Employed,Graduate,38,Single,Urban,0,Default
+41105,36444,451395,360,1,Self-Employed,Graduate,39,Single,Rural,3,Default
+90766,68916,360925,120,1,Business,Not Graduate,26,Married,Urban,3,Non-Default
+59262,8711,236339,300,1,Self-Employed,Not Graduate,36,Married,Semiurban,3,Non-Default
+140117,74318,467168,360,1,Salaried,Graduate,28,Single,Urban,2,Default
+38776,30707,365942,120,1,Self-Employed,Graduate,38,Married,Rural,0,Non-Default
+143376,39110,148696,180,1,Salaried,Graduate,63,Single,Rural,0,Non-Default
+107787,61788,100939,360,1,Salaried,Not Graduate,59,Married,Semiurban,3,Non-Default
+142948,38827,341660,360,1,Self-Employed,Not Graduate,32,Married,Rural,1,Non-Default
+70016,5655,237598,300,1,Business,Not Graduate,30,Married,Rural,3,Non-Default
+36959,44859,191521,240,1,Salaried,Not Graduate,27,Single,Urban,2,Non-Default
+134101,53625,100290,240,1,Business,Graduate,21,Single,Rural,4,Non-Default
+18748,52098,438832,300,0,Self-Employed,Graduate,56,Single,Urban,2,Default
+28545,15251,398805,300,1,Salaried,Graduate,41,Married,Semiurban,1,Default
+142659,526,385098,300,1,Self-Employed,Graduate,57,Married,Rural,3,Non-Default
+88530,68760,334890,240,1,Business,Not Graduate,44,Married,Urban,0,Non-Default
+108557,47837,117990,300,0,Self-Employed,Not Graduate,45,Married,Rural,3,Default
+76087,11536,108810,120,1,Self-Employed,Graduate,27,Single,Urban,1,Non-Default
+83840,28541,168362,360,0,Salaried,Graduate,62,Single,Semiurban,0,Default
+133451,79083,196295,360,1,Self-Employed,Graduate,37,Single,Urban,2,Non-Default
+66005,51027,183669,180,1,Self-Employed,Graduate,49,Married,Rural,4,Non-Default
+54353,34531,246749,180,1,Self-Employed,Graduate,50,Married,Urban,4,Non-Default
+67733,8712,314803,360,1,Salaried,Not Graduate,27,Single,Rural,3,Non-Default
+80318,65455,136516,120,1,Business,Not Graduate,53,Married,Semiurban,2,Non-Default
+82172,74744,124567,240,0,Business,Graduate,27,Single,Urban,1,Default
+108264,5109,327181,240,0,Self-Employed,Graduate,44,Married,Rural,4,Default
+41736,49268,176498,120,1,Salaried,Graduate,31,Married,Rural,2,Non-Default
+127859,54615,227810,240,1,Self-Employed,Not Graduate,29,Single,Rural,3,Non-Default
+127181,29759,62109,300,1,Business,Not Graduate,32,Single,Urban,0,Non-Default
+146926,60112,334154,360,0,Salaried,Not Graduate,55,Married,Urban,3,Default
+105084,26589,320931,360,1,Business,Graduate,24,Single,Urban,3,Non-Default
+22392,30015,289472,120,0,Business,Not Graduate,56,Single,Semiurban,2,Default
+70680,29009,189544,240,0,Salaried,Graduate,48,Married,Rural,4,Default
+65859,62046,296183,180,1,Salaried,Not Graduate,33,Married,Rural,2,Non-Default
+140657,26143,204455,180,1,Self-Employed,Not Graduate,43,Married,Semiurban,0,Non-Default
+85467,6154,373853,240,0,Self-Employed,Not Graduate,39,Single,Semiurban,2,Default
+113506,21804,294325,180,1,Business,Graduate,62,Married,Urban,1,Non-Default
+124751,41688,84518,120,0,Salaried,Graduate,57,Married,Urban,3,Default
+133906,64288,103909,120,1,Salaried,Not Graduate,59,Married,Urban,4,Non-Default
+40342,51195,330495,240,1,Self-Employed,Graduate,44,Married,Urban,0,Non-Default
+121308,20581,250696,180,0,Business,Graduate,36,Married,Urban,3,Default
+121081,52648,496546,120,1,Business,Graduate,53,Single,Urban,2,Default
+104045,30087,65282,120,1,Self-Employed,Graduate,32,Married,Semiurban,1,Non-Default
+49698,49930,289017,300,1,Salaried,Graduate,54,Married,Semiurban,2,Non-Default
+125078,32981,464994,300,1,Self-Employed,Graduate,27,Single,Semiurban,3,Default
+95623,69298,467480,120,0,Self-Employed,Graduate,31,Married,Rural,0,Default
+37671,46167,317219,240,0,Self-Employed,Not Graduate,51,Married,Rural,4,Default
+108384,75304,229526,360,1,Self-Employed,Graduate,49,Single,Urban,3,Non-Default
+101202,43408,78365,360,1,Salaried,Graduate,33,Married,Semiurban,0,Non-Default
+66663,39499,491416,120,0,Self-Employed,Not Graduate,51,Single,Rural,3,Default
+30708,52269,323146,120,1,Salaried,Not Graduate,22,Married,Rural,1,Non-Default
+106906,38559,326091,120,0,Self-Employed,Not Graduate,59,Single,Semiurban,2,Default
+64811,74319,260294,240,1,Business,Not Graduate,35,Single,Rural,4,Non-Default
+148883,48787,406984,300,1,Salaried,Graduate,31,Married,Rural,0,Default
+71250,35488,166219,120,0,Business,Not Graduate,54,Single,Semiurban,4,Default
+127547,74441,390754,120,1,Self-Employed,Not Graduate,59,Single,Rural,4,Non-Default
+139249,74663,364286,180,1,Self-Employed,Graduate,24,Married,Semiurban,4,Non-Default
+49754,22431,106307,240,1,Self-Employed,Graduate,31,Married,Rural,0,Non-Default
+148983,61681,185565,120,1,Salaried,Graduate,49,Single,Semiurban,0,Non-Default
+99896,63483,305095,180,1,Business,Not Graduate,22,Married,Rural,4,Non-Default
+86295,49153,362229,360,1,Salaried,Graduate,36,Single,Rural,2,Non-Default
+115689,6368,84228,120,1,Salaried,Not Graduate,59,Single,Semiurban,3,Non-Default
+26111,27424,260748,120,1,Self-Employed,Graduate,33,Married,Rural,4,Default
+52504,45004,495091,180,1,Business,Graduate,57,Married,Semiurban,1,Default
+147874,56985,474871,240,1,Self-Employed,Not Graduate,37,Single,Semiurban,4,Default
+23155,50069,93472,120,0,Salaried,Graduate,41,Married,Rural,0,Default
+54384,52326,361581,360,1,Self-Employed,Graduate,64,Married,Urban,3,Non-Default
+127561,23398,492632,120,1,Business,Graduate,39,Single,Rural,1,Default
+62254,50861,371855,360,1,Self-Employed,Graduate,27,Single,Urban,3,Non-Default
+36918,75897,187888,300,1,Business,Graduate,58,Single,Urban,3,Non-Default
+100981,68577,127175,300,1,Business,Not Graduate,28,Single,Rural,1,Non-Default
+45306,65641,114307,360,1,Self-Employed,Not Graduate,33,Single,Urban,4,Non-Default
+61843,9078,358877,240,1,Salaried,Graduate,57,Single,Semiurban,4,Non-Default
+135975,25003,440346,120,0,Self-Employed,Not Graduate,22,Married,Semiurban,4,Default
+111601,62768,145028,120,1,Salaried,Not Graduate,61,Single,Urban,2,Non-Default
+122512,51047,192312,300,1,Salaried,Not Graduate,31,Married,Semiurban,4,Non-Default
+126472,71626,142493,360,1,Self-Employed,Graduate,44,Married,Rural,1,Non-Default
+148121,57660,175149,120,0,Salaried,Graduate,26,Single,Semiurban,2,Default
+118727,49786,279416,120,1,Salaried,Graduate,46,Married,Urban,4,Non-Default
+127893,1925,252435,240,1,Self-Employed,Not Graduate,27,Single,Rural,2,Non-Default
+35932,26015,213834,180,0,Self-Employed,Not Graduate,59,Married,Semiurban,1,Default
+132796,33320,320403,300,1,Self-Employed,Graduate,39,Single,Rural,4,Non-Default
+44855,64881,231211,300,1,Salaried,Graduate,26,Single,Urban,0,Non-Default
+22400,26289,440919,180,1,Business,Not Graduate,63,Single,Semiurban,1,Default
+132858,3389,326993,120,1,Salaried,Not Graduate,49,Single,Rural,3,Non-Default
+30151,25683,393912,240,1,Business,Graduate,63,Married,Rural,3,Non-Default
+81690,13629,418252,240,0,Self-Employed,Not Graduate,59,Married,Semiurban,1,Default
+19499,61550,401853,300,1,Business,Not Graduate,22,Married,Rural,3,Default
+21295,24826,367013,240,1,Self-Employed,Not Graduate,39,Married,Rural,1,Default
+135885,26630,439032,180,1,Self-Employed,Not Graduate,24,Married,Urban,0,Default
+141071,46163,113095,120,0,Business,Not Graduate,26,Single,Urban,1,Default
+74040,66435,167886,180,0,Self-Employed,Not Graduate,57,Single,Urban,4,Default
+27183,11653,383054,360,1,Business,Not Graduate,48,Single,Urban,4,Default
+131336,27961,335711,300,1,Self-Employed,Graduate,50,Single,Urban,2,Non-Default
+47711,74137,85292,240,1,Salaried,Graduate,27,Single,Urban,3,Non-Default
+20539,33662,124813,360,1,Salaried,Not Graduate,29,Married,Semiurban,3,Default
+141063,56446,147136,240,0,Self-Employed,Not Graduate,45,Single,Urban,1,Default
+148629,21288,101631,120,0,Self-Employed,Not Graduate,53,Single,Rural,3,Default
+53360,36877,59885,120,1,Business,Graduate,21,Married,Semiurban,4,Non-Default
+148272,15313,235378,120,1,Salaried,Graduate,26,Married,Rural,0,Non-Default
+36357,72715,378458,240,0,Business,Not Graduate,38,Single,Urban,1,Default
+134121,10326,377231,360,1,Self-Employed,Graduate,30,Single,Urban,3,Non-Default
+92505,1560,472381,120,1,Self-Employed,Not Graduate,48,Married,Rural,4,Default
+17869,79148,408142,360,1,Business,Not Graduate,31,Single,Rural,2,Default
+65108,26745,99812,240,1,Self-Employed,Not Graduate,53,Single,Rural,3,Non-Default
+127296,31890,231572,360,1,Salaried,Not Graduate,21,Single,Semiurban,0,Non-Default
+109179,20022,370787,240,1,Business,Not Graduate,33,Married,Urban,0,Non-Default
+105272,52579,94900,240,1,Salaried,Not Graduate,57,Single,Rural,3,Non-Default
+53467,70316,486162,300,1,Salaried,Not Graduate,40,Single,Urban,3,Default
+38328,28380,451067,240,1,Salaried,Graduate,21,Married,Rural,4,Default
+106412,2356,328432,240,1,Business,Not Graduate,23,Married,Urban,3,Non-Default
+73871,70326,122692,180,1,Self-Employed,Graduate,38,Married,Semiurban,2,Non-Default
+143391,20049,450584,120,1,Salaried,Not Graduate,61,Single,Urban,4,Default
+101416,75717,397580,300,1,Salaried,Not Graduate,34,Married,Rural,1,Non-Default
+85271,16082,277208,300,0,Salaried,Graduate,51,Single,Urban,2,Default
+59064,661,96403,300,1,Self-Employed,Graduate,47,Married,Semiurban,4,Non-Default
+122450,37412,141170,180,1,Self-Employed,Not Graduate,37,Single,Semiurban,4,Non-Default
+34830,2920,321312,240,1,Business,Graduate,49,Married,Urban,0,Non-Default
+131381,60315,362023,120,1,Self-Employed,Not Graduate,56,Single,Rural,4,Non-Default
+62333,79561,109871,360,0,Business,Not Graduate,57,Single,Semiurban,2,Default
+149508,8946,82174,240,1,Business,Graduate,46,Married,Semiurban,3,Non-Default
+91213,45500,280823,180,0,Business,Graduate,37,Married,Urban,2,Default
+45746,16309,273563,240,1,Business,Graduate,42,Single,Semiurban,1,Non-Default
+64377,55230,187653,240,1,Business,Graduate,45,Married,Semiurban,4,Non-Default
+69045,30027,160155,180,1,Salaried,Not Graduate,22,Single,Rural,4,Non-Default
+112888,72541,383997,300,1,Self-Employed,Graduate,42,Married,Rural,4,Non-Default
+122455,59321,376190,300,1,Salaried,Graduate,25,Married,Rural,4,Non-Default
+108179,956,361822,120,1,Business,Graduate,24,Single,Urban,0,Non-Default
+60714,74131,338793,120,1,Self-Employed,Graduate,56,Married,Semiurban,0,Non-Default
+117946,47908,177795,300,1,Salaried,Graduate,26,Married,Urban,3,Non-Default
+124616,78339,138668,360,1,Salaried,Not Graduate,41,Single,Semiurban,4,Non-Default
+120983,25963,263397,240,1,Business,Not Graduate,33,Single,Semiurban,1,Non-Default
+139123,39443,195639,360,1,Salaried,Graduate,57,Married,Semiurban,3,Non-Default
+58484,39063,402050,240,1,Salaried,Graduate,45,Single,Rural,4,Default
+97989,4703,289141,300,1,Salaried,Not Graduate,46,Married,Urban,0,Non-Default
+51212,65128,146019,120,1,Salaried,Graduate,59,Married,Urban,1,Non-Default
+58525,72099,390146,120,1,Salaried,Not Graduate,40,Single,Semiurban,3,Non-Default
+78208,25849,78803,360,1,Business,Not Graduate,53,Single,Urban,1,Non-Default
+48828,31860,199302,120,1,Business,Graduate,34,Single,Rural,4,Non-Default
+18420,31585,198934,300,1,Salaried,Not Graduate,56,Single,Urban,2,Default
+111752,22015,486571,360,1,Business,Graduate,37,Single,Semiurban,1,Default
+146373,77539,474475,240,1,Business,Graduate,41,Single,Rural,1,Default
+130294,43585,280147,120,0,Self-Employed,Not Graduate,36,Married,Rural,0,Default
+139019,26958,80795,180,1,Salaried,Not Graduate,36,Married,Semiurban,4,Non-Default
+80726,26017,320914,120,0,Business,Graduate,40,Single,Urban,1,Default
+130668,76707,61093,240,1,Business,Not Graduate,49,Married,Semiurban,4,Non-Default
+21102,45350,489787,360,1,Salaried,Graduate,48,Married,Urban,0,Default
+133015,12201,443409,240,1,Self-Employed,Not Graduate,28,Married,Urban,4,Default
+41641,29426,412455,180,1,Salaried,Not Graduate,44,Married,Rural,0,Default
+118746,17778,329713,300,1,Self-Employed,Graduate,23,Single,Semiurban,0,Non-Default
+51631,45241,323334,120,1,Salaried,Graduate,45,Married,Rural,3,Non-Default
+87991,42229,374968,360,1,Salaried,Graduate,39,Married,Semiurban,4,Non-Default
+19014,48364,223824,300,0,Salaried,Not Graduate,53,Single,Semiurban,2,Default
+26093,57056,213399,240,0,Salaried,Graduate,22,Single,Rural,3,Default
+33070,27490,354214,360,1,Self-Employed,Graduate,35,Single,Semiurban,0,Non-Default
+50777,19975,90197,300,1,Self-Employed,Not Graduate,42,Single,Semiurban,2,Non-Default
+71958,26723,52261,360,1,Business,Not Graduate,30,Married,Urban,1,Non-Default
+97074,23279,207584,180,1,Salaried,Graduate,38,Single,Semiurban,1,Non-Default
+25729,78301,449932,180,1,Self-Employed,Graduate,42,Married,Semiurban,3,Default
+120864,11561,398939,120,1,Self-Employed,Graduate,47,Married,Rural,2,Non-Default
+145858,66061,341077,120,1,Self-Employed,Graduate,33,Single,Rural,4,Non-Default
+120510,49153,185450,180,1,Salaried,Not Graduate,53,Single,Semiurban,2,Non-Default
+69748,33142,90583,360,1,Business,Not Graduate,25,Single,Urban,3,Non-Default
+20801,26916,424226,180,1,Self-Employed,Graduate,46,Single,Urban,4,Default
+44592,64324,397515,120,1,Salaried,Graduate,33,Single,Rural,4,Non-Default
+25647,44965,210105,180,1,Self-Employed,Graduate,47,Single,Semiurban,1,Default
+125627,4648,467216,180,1,Self-Employed,Not Graduate,34,Married,Semiurban,2,Default
+85316,35133,161032,360,1,Business,Graduate,44,Married,Urban,4,Non-Default
+17368,50677,256940,300,1,Self-Employed,Graduate,23,Married,Urban,3,Default
+92575,70135,354748,120,1,Self-Employed,Not Graduate,50,Married,Urban,1,Non-Default
+21655,35046,407218,360,1,Salaried,Not Graduate,55,Single,Rural,4,Default
+85031,47064,276727,180,1,Salaried,Graduate,34,Single,Semiurban,2,Non-Default
+102922,69350,123869,180,0,Business,Graduate,32,Married,Rural,1,Default
+139046,45893,317554,300,0,Salaried,Not Graduate,48,Married,Semiurban,2,Default
+47097,61272,395519,120,1,Salaried,Graduate,64,Married,Rural,2,Non-Default
+139862,67649,237116,120,1,Business,Graduate,49,Single,Semiurban,2,Non-Default
+133834,64674,244387,240,0,Self-Employed,Not Graduate,63,Single,Urban,1,Default
+108848,13760,408199,120,1,Business,Not Graduate,37,Single,Urban,4,Default
+67921,21927,252416,300,1,Salaried,Not Graduate,60,Married,Urban,0,Non-Default
+141141,61367,450012,240,1,Business,Graduate,41,Married,Rural,4,Default
+37677,12588,136716,240,1,Self-Employed,Not Graduate,43,Single,Urban,1,Non-Default
+70609,52233,104245,180,1,Business,Not Graduate,40,Single,Semiurban,0,Non-Default
+46024,44738,93056,180,1,Salaried,Graduate,31,Married,Rural,0,Non-Default
+85313,33397,460925,120,0,Salaried,Graduate,54,Married,Semiurban,0,Default
+142813,76367,300736,240,0,Business,Not Graduate,30,Single,Rural,3,Default
+110285,71260,370701,180,1,Self-Employed,Not Graduate,30,Married,Semiurban,1,Non-Default
+128632,76619,329687,300,0,Business,Graduate,63,Single,Semiurban,3,Default
+18051,19816,480634,180,1,Self-Employed,Graduate,26,Single,Rural,0,Default
+129692,42240,275683,180,1,Self-Employed,Not Graduate,56,Married,Rural,3,Non-Default
+102235,6276,408182,240,1,Business,Not Graduate,44,Married,Urban,3,Default
+88523,79530,459940,240,0,Self-Employed,Graduate,32,Married,Urban,1,Default
+109476,23499,315972,360,1,Salaried,Not Graduate,63,Single,Semiurban,2,Non-Default
+32019,71635,166656,300,1,Business,Graduate,43,Married,Semiurban,3,Non-Default
+98613,35946,67087,240,1,Self-Employed,Not Graduate,47,Married,Semiurban,3,Non-Default
+101672,55204,455821,120,0,Salaried,Graduate,57,Single,Rural,0,Default
+88847,51886,343481,300,1,Business,Graduate,26,Single,Rural,0,Non-Default
+97750,71652,186554,300,1,Salaried,Not Graduate,21,Married,Urban,0,Non-Default
+43251,15563,377477,240,1,Salaried,Not Graduate,26,Single,Semiurban,4,Non-Default
+118481,9847,232024,300,1,Salaried,Graduate,42,Single,Urban,3,Non-Default
+127566,26155,186535,240,0,Self-Employed,Not Graduate,61,Single,Rural,0,Default
+40945,79671,293236,180,0,Business,Not Graduate,44,Married,Rural,1,Default
+105852,67278,120448,360,1,Business,Not Graduate,45,Married,Rural,4,Non-Default
+47217,18309,54648,180,1,Self-Employed,Graduate,35,Single,Urban,2,Non-Default
+23308,619,442720,240,1,Business,Not Graduate,46,Single,Rural,3,Default
+20949,50108,345767,240,1,Salaried,Not Graduate,28,Single,Semiurban,3,Default
+147222,34707,85634,180,0,Business,Graduate,44,Married,Urban,1,Default
+115235,20337,487818,120,1,Self-Employed,Not Graduate,58,Single,Rural,2,Default
+89740,66504,426742,120,1,Salaried,Not Graduate,26,Single,Urban,2,Default
+131352,47614,361478,120,1,Self-Employed,Graduate,55,Married,Urban,4,Non-Default
+81617,281,380792,240,1,Salaried,Graduate,62,Single,Rural,3,Non-Default
+31896,27420,72054,300,1,Salaried,Not Graduate,21,Married,Rural,0,Non-Default
+145798,39030,120028,240,1,Business,Not Graduate,56,Married,Urban,1,Non-Default
+20237,1058,72207,300,1,Salaried,Graduate,32,Married,Urban,1,Default
+35056,76260,280893,180,1,Self-Employed,Graduate,58,Single,Rural,1,Non-Default
+129548,28404,131554,360,1,Business,Not Graduate,31,Single,Semiurban,1,Non-Default
+126488,29856,202458,300,1,Self-Employed,Not Graduate,32,Married,Urban,0,Non-Default
+149415,9200,133276,120,0,Salaried,Not Graduate,62,Single,Urban,0,Default
+44375,64178,364925,240,1,Self-Employed,Graduate,59,Married,Semiurban,4,Non-Default
+31964,33997,233852,180,1,Self-Employed,Not Graduate,27,Single,Rural,3,Non-Default
+128429,25611,242512,120,1,Salaried,Graduate,31,Married,Rural,0,Non-Default
+82215,41235,487415,180,1,Business,Graduate,56,Married,Semiurban,4,Default
+84042,35057,373179,360,1,Self-Employed,Graduate,51,Single,Rural,2,Non-Default
+108468,1239,58210,240,0,Salaried,Not Graduate,53,Single,Rural,3,Default
+24435,65661,94363,240,1,Business,Not Graduate,33,Single,Urban,0,Default
+93832,45272,292247,360,1,Business,Not Graduate,38,Single,Urban,2,Non-Default
+66293,61212,128279,240,1,Business,Graduate,61,Married,Urban,4,Non-Default
+93781,15398,241420,300,1,Self-Employed,Not Graduate,44,Married,Semiurban,0,Non-Default
+58919,56503,236356,180,1,Self-Employed,Graduate,29,Single,Rural,0,Non-Default
+136172,6638,253196,120,0,Self-Employed,Graduate,51,Single,Rural,2,Default
+109758,6570,249919,360,0,Business,Graduate,61,Married,Urban,0,Default
+71573,68785,465648,300,1,Self-Employed,Graduate,30,Single,Urban,1,Default
+74101,9110,307324,120,1,Salaried,Graduate,22,Single,Semiurban,0,Non-Default
+41646,79141,245161,120,1,Self-Employed,Graduate,58,Single,Rural,3,Non-Default
+119185,12115,498614,360,0,Self-Employed,Not Graduate,35,Single,Semiurban,2,Default
+38049,39062,280363,300,1,Business,Graduate,23,Married,Rural,3,Non-Default
+113116,22911,184393,120,1,Self-Employed,Not Graduate,63,Married,Semiurban,4,Non-Default
+112379,32556,393492,120,1,Salaried,Graduate,51,Single,Urban,3,Non-Default
+83385,78131,480599,300,0,Business,Not Graduate,26,Married,Semiurban,1,Default
+141131,1969,425960,240,0,Salaried,Not Graduate,23,Single,Semiurban,1,Default
+38289,43753,259754,120,1,Business,Not Graduate,31,Single,Urban,3,Non-Default
+125226,4470,173053,180,1,Business,Not Graduate,35,Single,Rural,4,Non-Default
+115793,10225,233965,300,1,Self-Employed,Graduate,48,Married,Rural,0,Non-Default
+24823,23196,216892,120,0,Salaried,Graduate,30,Married,Urban,1,Default
+56975,13669,378406,360,1,Business,Graduate,58,Married,Semiurban,3,Non-Default
+24540,37380,184832,180,1,Self-Employed,Graduate,27,Married,Semiurban,3,Default
+31364,48320,203262,120,1,Business,Not Graduate,35,Married,Semiurban,3,Non-Default
+42663,47414,117411,180,1,Business,Not Graduate,38,Single,Rural,0,Non-Default
+66991,15577,335521,180,1,Business,Not Graduate,38,Single,Semiurban,2,Non-Default
+119182,55409,489953,240,0,Business,Graduate,61,Married,Rural,4,Default
+109704,28625,88211,180,1,Business,Not Graduate,44,Married,Semiurban,2,Non-Default
+64115,24089,263981,240,1,Business,Graduate,22,Married,Urban,4,Non-Default
+106007,36487,315888,300,1,Self-Employed,Not Graduate,60,Single,Urban,4,Non-Default
+26938,65838,306638,240,1,Business,Not Graduate,40,Married,Rural,3,Default
+106680,50138,337139,360,1,Salaried,Not Graduate,54,Single,Rural,1,Non-Default
+19000,42823,198049,120,0,Self-Employed,Not Graduate,63,Single,Urban,3,Default
+116042,37208,279010,300,1,Salaried,Not Graduate,46,Married,Urban,0,Non-Default
+108610,54061,84542,300,0,Business,Graduate,27,Single,Semiurban,4,Default
+118691,30659,60651,360,0,Salaried,Not Graduate,58,Single,Urban,1,Default
+53304,31890,149239,240,1,Business,Graduate,50,Married,Rural,4,Non-Default
+84449,79134,391075,120,1,Business,Graduate,62,Single,Urban,4,Non-Default
+97986,47055,276416,240,1,Self-Employed,Graduate,25,Married,Rural,3,Non-Default
+123940,19508,414256,180,1,Self-Employed,Graduate,31,Single,Rural,1,Default
+53494,42287,328859,240,1,Business,Graduate,21,Married,Semiurban,1,Non-Default
+18373,78916,487625,300,1,Self-Employed,Graduate,54,Married,Semiurban,4,Default
+112532,26984,205378,120,1,Salaried,Graduate,21,Single,Semiurban,1,Non-Default
+107658,8125,200158,240,1,Self-Employed,Graduate,39,Married,Semiurban,1,Non-Default
+138633,36059,457592,120,1,Self-Employed,Not Graduate,22,Single,Urban,3,Default
+115386,69569,373494,120,1,Salaried,Not Graduate,41,Single,Semiurban,2,Non-Default
+42350,17087,383569,180,1,Self-Employed,Graduate,40,Married,Urban,0,Non-Default
+108008,5704,479852,180,1,Business,Graduate,43,Single,Semiurban,2,Default
+109297,60576,398264,300,1,Salaried,Graduate,41,Married,Semiurban,1,Non-Default
+40351,73384,427033,360,0,Business,Not Graduate,44,Single,Rural,4,Default
+103668,72460,494865,120,1,Salaried,Not Graduate,24,Single,Urban,0,Default
+129585,27208,477826,360,0,Business,Graduate,32,Married,Rural,0,Default
+90353,66024,191130,300,1,Business,Graduate,42,Single,Semiurban,4,Non-Default
+80953,39882,305948,120,1,Self-Employed,Not Graduate,40,Single,Urban,0,Non-Default
+72458,25923,386781,120,1,Business,Not Graduate,38,Single,Semiurban,4,Non-Default
+35358,29165,382338,360,1,Self-Employed,Graduate,21,Single,Rural,0,Non-Default
+18267,67203,389061,240,1,Salaried,Graduate,50,Single,Urban,2,Default
+97745,4114,114200,180,1,Business,Graduate,53,Single,Rural,0,Non-Default
+104588,64965,155848,240,1,Business,Graduate,44,Single,Semiurban,3,Non-Default
+53513,36321,156022,360,1,Salaried,Not Graduate,34,Single,Semiurban,4,Non-Default
+26338,73297,227691,180,0,Salaried,Not Graduate,56,Married,Semiurban,0,Default
+146484,25426,460370,240,0,Business,Graduate,25,Single,Urban,4,Default
+22543,17772,462755,180,1,Salaried,Graduate,31,Single,Rural,3,Default
+120891,3712,306453,120,1,Self-Employed,Graduate,44,Married,Rural,0,Non-Default
+75692,1367,372202,240,1,Salaried,Not Graduate,51,Married,Semiurban,0,Non-Default
+59425,51924,112068,180,1,Salaried,Graduate,33,Married,Rural,3,Non-Default
+53756,3726,412076,180,0,Business,Graduate,36,Single,Urban,3,Default
+33888,27723,211445,180,0,Self-Employed,Graduate,44,Married,Semiurban,3,Default
+62295,9108,214226,240,1,Salaried,Not Graduate,33,Married,Semiurban,4,Non-Default
+129352,77714,187103,300,0,Self-Employed,Graduate,44,Single,Semiurban,3,Default
+98042,35643,274605,240,1,Self-Employed,Not Graduate,46,Single,Urban,4,Non-Default
+100999,31324,253047,360,1,Self-Employed,Graduate,22,Married,Semiurban,2,Non-Default
+32955,8927,334929,240,1,Business,Graduate,36,Married,Semiurban,0,Non-Default
+52841,22443,299768,180,0,Salaried,Graduate,58,Single,Semiurban,0,Default
+85640,79973,209741,120,0,Business,Not Graduate,21,Single,Semiurban,1,Default
+76476,63449,144475,240,0,Salaried,Graduate,31,Single,Rural,2,Default
+59811,76743,52282,240,1,Salaried,Graduate,55,Single,Semiurban,3,Non-Default
+86180,60233,215696,180,1,Business,Not Graduate,63,Single,Urban,3,Non-Default
+127856,25537,229510,120,1,Self-Employed,Not Graduate,49,Married,Semiurban,2,Non-Default
+83450,77576,270972,120,1,Self-Employed,Not Graduate,57,Single,Semiurban,3,Non-Default
+126888,22612,379678,360,1,Salaried,Graduate,37,Single,Rural,1,Non-Default
+125448,6471,212777,240,0,Business,Not Graduate,59,Single,Semiurban,4,Default
+29397,35631,481460,120,1,Self-Employed,Graduate,62,Single,Rural,0,Default
+146800,31348,387108,120,1,Self-Employed,Not Graduate,48,Single,Urban,2,Non-Default
+134180,64732,218509,300,1,Salaried,Not Graduate,49,Married,Rural,0,Non-Default
+81234,1177,258944,300,1,Salaried,Not Graduate,63,Single,Semiurban,4,Non-Default
+54954,4760,169006,120,1,Business,Graduate,23,Married,Urban,2,Non-Default
+94459,32779,286440,360,1,Salaried,Graduate,30,Single,Semiurban,4,Non-Default
+74163,21636,254054,120,1,Self-Employed,Graduate,62,Married,Rural,3,Non-Default
+66934,53551,362727,180,1,Self-Employed,Graduate,34,Married,Urban,3,Non-Default
+69098,11556,350536,240,1,Self-Employed,Graduate,32,Single,Urban,3,Non-Default
+20486,27598,57461,360,1,Self-Employed,Graduate,62,Single,Rural,4,Default
+101900,11563,150123,180,1,Business,Graduate,50,Single,Rural,4,Non-Default
+141020,46819,322660,360,1,Business,Graduate,52,Single,Urban,4,Non-Default
+117795,73770,198586,180,0,Salaried,Graduate,52,Single,Urban,0,Default
+102508,26966,433395,240,1,Salaried,Not Graduate,62,Married,Rural,4,Default
+133324,59889,479484,240,1,Salaried,Not Graduate,52,Single,Semiurban,3,Default
+75566,26987,281496,300,1,Business,Graduate,46,Single,Urban,1,Non-Default
+42192,78714,217860,180,1,Self-Employed,Graduate,21,Married,Rural,4,Non-Default
+16062,58348,256821,300,0,Salaried,Graduate,62,Single,Semiurban,1,Default
+99076,24596,242121,180,1,Self-Employed,Graduate,22,Married,Urban,3,Non-Default
+104780,33174,374637,300,0,Salaried,Not Graduate,37,Single,Urban,4,Default
+36689,64106,86027,240,1,Salaried,Not Graduate,50,Married,Rural,0,Non-Default
+26174,69967,405691,360,1,Salaried,Graduate,59,Single,Semiurban,0,Default
+103461,59182,223921,300,1,Salaried,Not Graduate,27,Married,Urban,1,Non-Default
+141174,39310,412271,180,1,Salaried,Not Graduate,47,Married,Semiurban,0,Default
+118033,56088,198930,180,1,Self-Employed,Graduate,29,Single,Semiurban,0,Non-Default
+24348,8906,265234,240,1,Salaried,Graduate,42,Single,Urban,0,Default
+53102,36914,129003,180,1,Self-Employed,Graduate,54,Single,Semiurban,3,Non-Default
+89460,45379,233467,120,1,Business,Graduate,21,Married,Urban,0,Non-Default
+117634,78612,89758,360,1,Salaried,Not Graduate,29,Married,Semiurban,2,Non-Default
+104930,37650,366456,300,1,Self-Employed,Graduate,40,Married,Urban,4,Non-Default
+21801,46881,380814,360,0,Business,Not Graduate,39,Single,Rural,0,Default
+118150,46413,132279,240,1,Business,Graduate,56,Single,Urban,0,Non-Default
+16542,6012,65434,300,1,Business,Not Graduate,60,Married,Urban,0,Default
+36677,50115,245119,300,1,Self-Employed,Graduate,24,Single,Urban,2,Non-Default
+54081,7151,490991,120,0,Salaried,Graduate,29,Married,Semiurban,0,Default
+108105,57716,387913,240,1,Salaried,Not Graduate,61,Single,Rural,0,Non-Default
+34065,36378,295754,180,1,Self-Employed,Not Graduate,42,Single,Semiurban,4,Non-Default
+103092,42652,378821,120,0,Salaried,Not Graduate,38,Married,Semiurban,2,Default
+69693,72430,133555,120,1,Self-Employed,Graduate,32,Single,Urban,2,Non-Default
+41962,13467,178379,360,1,Salaried,Not Graduate,62,Single,Semiurban,0,Non-Default
+43295,31010,266992,360,1,Business,Not Graduate,63,Single,Urban,2,Non-Default
+28807,54691,289511,360,1,Salaried,Not Graduate,59,Single,Rural,1,Default
+147396,64157,226806,120,1,Self-Employed,Not Graduate,29,Single,Semiurban,2,Non-Default
+106267,12289,413809,180,0,Self-Employed,Not Graduate,26,Married,Semiurban,2,Default
+34870,44976,483819,300,1,Business,Not Graduate,39,Single,Semiurban,2,Default
+41790,43596,118803,360,1,Self-Employed,Not Graduate,27,Married,Urban,3,Non-Default
+133874,23171,482548,180,1,Salaried,Not Graduate,36,Single,Urban,3,Default
+40289,44139,403847,240,1,Salaried,Not Graduate,25,Single,Semiurban,3,Default
+30485,48713,333456,360,1,Business,Graduate,36,Married,Semiurban,2,Non-Default
+59482,29734,274448,300,1,Self-Employed,Graduate,21,Married,Rural,1,Non-Default
+101188,72588,225251,240,0,Business,Not Graduate,57,Single,Rural,2,Default
+19748,63646,252514,240,1,Salaried,Graduate,59,Single,Rural,0,Default
+18709,3654,295404,300,1,Business,Graduate,39,Married,Rural,1,Default
+138961,18743,167961,360,1,Self-Employed,Not Graduate,57,Married,Rural,3,Non-Default
+45355,48368,352523,120,1,Business,Not Graduate,37,Married,Urban,4,Non-Default
+57918,74172,67297,300,0,Self-Employed,Not Graduate,46,Married,Rural,1,Default
+67224,6441,314155,300,1,Self-Employed,Not Graduate,42,Single,Rural,3,Non-Default
+54298,24611,170234,300,1,Salaried,Not Graduate,28,Single,Semiurban,1,Non-Default
+95219,12149,94014,240,1,Salaried,Not Graduate,53,Single,Urban,1,Non-Default
+76629,59189,293166,180,1,Salaried,Graduate,22,Single,Rural,2,Non-Default
+81040,21675,454954,120,1,Self-Employed,Not Graduate,50,Single,Rural,0,Default
+43016,71031,406477,360,0,Business,Graduate,40,Married,Rural,4,Default
+38960,42668,228570,360,1,Self-Employed,Not Graduate,38,Married,Semiurban,3,Non-Default
+48591,13673,308864,180,0,Salaried,Not Graduate,63,Married,Semiurban,1,Default
+118333,76666,323264,300,1,Salaried,Graduate,30,Single,Semiurban,4,Non-Default
+129821,65429,451983,120,1,Business,Not Graduate,44,Married,Rural,1,Default
+51395,23669,334996,360,0,Salaried,Not Graduate,24,Single,Semiurban,0,Default
+144695,34068,391383,360,1,Salaried,Graduate,57,Single,Rural,4,Non-Default
+49620,9435,444145,300,1,Salaried,Not Graduate,24,Single,Urban,3,Default
+143148,52249,258559,180,1,Business,Graduate,33,Married,Rural,1,Non-Default
+35559,37384,141575,120,1,Self-Employed,Not Graduate,45,Single,Semiurban,0,Non-Default
+108396,76153,145040,180,1,Salaried,Not Graduate,33,Single,Urban,4,Non-Default
+36732,75388,198510,180,1,Business,Graduate,38,Married,Rural,1,Non-Default
+106362,31401,229587,120,1,Salaried,Not Graduate,44,Single,Urban,1,Non-Default
+28843,71831,55744,120,0,Business,Graduate,22,Married,Urban,3,Default
+129065,34084,264892,360,1,Salaried,Graduate,53,Single,Urban,0,Non-Default
+86726,55826,485633,360,1,Business,Graduate,39,Married,Rural,2,Default
+32640,36451,450285,120,1,Salaried,Not Graduate,29,Single,Semiurban,1,Default
+67528,7227,354503,240,1,Self-Employed,Not Graduate,48,Single,Rural,4,Non-Default
+53413,31910,200871,360,0,Salaried,Graduate,55,Married,Semiurban,3,Default
+67638,36041,410890,240,0,Business,Not Graduate,59,Single,Rural,3,Default
+125133,65681,274834,120,1,Salaried,Not Graduate,30,Married,Rural,1,Non-Default
+121357,65481,170906,360,1,Self-Employed,Not Graduate,21,Single,Rural,1,Non-Default
+93859,68576,251260,180,0,Salaried,Graduate,62,Married,Semiurban,1,Default
+114657,64174,270931,120,1,Business,Not Graduate,41,Single,Rural,2,Non-Default
+26023,26160,303593,300,1,Business,Graduate,29,Single,Urban,1,Default
+36447,17633,288746,240,1,Self-Employed,Not Graduate,35,Single,Rural,0,Non-Default
+140899,17014,57597,120,1,Business,Not Graduate,55,Married,Urban,4,Non-Default
+38959,49104,359237,120,0,Salaried,Graduate,25,Married,Semiurban,1,Default
+81203,41621,480442,360,1,Salaried,Not Graduate,61,Married,Semiurban,2,Default
+134156,77231,253199,360,1,Salaried,Graduate,42,Married,Rural,4,Non-Default
+24337,68388,426794,360,1,Business,Not Graduate,61,Married,Rural,3,Default
+61427,16014,258434,300,1,Salaried,Graduate,43,Single,Rural,1,Non-Default
+76529,33755,207489,360,1,Salaried,Not Graduate,27,Single,Urban,4,Non-Default
+117023,40390,461909,120,1,Salaried,Not Graduate,43,Single,Semiurban,3,Default
+99665,23711,433100,360,0,Self-Employed,Not Graduate,64,Single,Urban,2,Default
+120787,57993,165598,180,1,Business,Graduate,45,Single,Urban,0,Non-Default
+48307,74696,300100,360,1,Business,Graduate,47,Married,Rural,1,Non-Default
+142016,27213,308589,300,0,Business,Graduate,61,Single,Rural,0,Default
+19835,57784,234233,180,1,Self-Employed,Not Graduate,26,Married,Urban,2,Default
+35159,7421,302388,120,0,Business,Graduate,54,Single,Urban,4,Default
+136790,17727,183241,120,1,Self-Employed,Graduate,29,Married,Rural,4,Non-Default
+120616,4358,265164,240,1,Self-Employed,Graduate,53,Married,Rural,2,Non-Default
+93752,65108,203124,180,1,Business,Graduate,26,Married,Urban,2,Non-Default
+70284,32117,254923,240,1,Salaried,Graduate,57,Single,Rural,1,Non-Default
+72043,31910,58036,180,1,Salaried,Graduate,51,Single,Rural,3,Non-Default
+112007,55754,81778,180,1,Business,Graduate,54,Single,Urban,0,Non-Default
+97844,62438,470950,300,1,Business,Graduate,61,Single,Urban,0,Default
+42532,29371,204245,240,1,Self-Employed,Graduate,49,Married,Semiurban,4,Non-Default
+137402,51501,211475,300,0,Business,Graduate,34,Married,Urban,4,Default
+133012,60946,252747,180,1,Self-Employed,Not Graduate,56,Married,Rural,1,Non-Default
+71178,38467,449560,120,0,Business,Not Graduate,56,Married,Urban,2,Default
+64407,17625,68800,180,1,Salaried,Graduate,35,Single,Urban,0,Non-Default
+65990,33893,337516,300,1,Salaried,Not Graduate,28,Married,Urban,1,Non-Default
+144473,76329,373660,240,0,Business,Not Graduate,46,Single,Semiurban,4,Default
+73141,31007,332682,240,1,Self-Employed,Graduate,56,Married,Semiurban,4,Non-Default
+71570,39532,376062,300,1,Salaried,Graduate,41,Married,Rural,0,Non-Default
+16015,54253,458189,240,1,Self-Employed,Graduate,48,Married,Semiurban,4,Default
+76813,12323,383299,360,0,Business,Not Graduate,24,Single,Urban,4,Default
+42712,73379,281312,120,1,Business,Graduate,36,Single,Semiurban,3,Non-Default
+115497,14210,109500,120,1,Salaried,Not Graduate,42,Married,Urban,2,Non-Default
+127816,16456,217647,120,1,Business,Graduate,32,Married,Semiurban,4,Non-Default
+143778,31367,286527,240,1,Salaried,Not Graduate,36,Married,Semiurban,3,Non-Default
+77292,54624,485477,240,1,Self-Employed,Not Graduate,60,Single,Semiurban,1,Default
+38833,10106,160659,180,0,Salaried,Graduate,58,Single,Urban,4,Default
+35309,68008,77716,180,1,Salaried,Graduate,62,Single,Semiurban,1,Non-Default
+21970,72240,446452,120,1,Self-Employed,Not Graduate,57,Married,Urban,4,Default
+87474,64315,459064,360,1,Salaried,Not Graduate,49,Single,Urban,0,Default
+61540,69249,52352,180,1,Salaried,Graduate,38,Married,Rural,3,Non-Default
+33017,70587,183004,180,1,Business,Graduate,30,Single,Semiurban,3,Non-Default
+90880,10756,388593,240,1,Self-Employed,Not Graduate,62,Married,Rural,0,Non-Default
+120570,68011,58556,360,1,Salaried,Graduate,59,Married,Rural,2,Non-Default
+23702,36378,311973,120,1,Self-Employed,Not Graduate,38,Single,Urban,3,Default
+146456,4255,398980,180,1,Self-Employed,Graduate,21,Married,Semiurban,1,Non-Default
+15404,14484,186570,360,1,Salaried,Graduate,59,Married,Urban,3,Default
+27763,56549,257190,360,1,Business,Graduate,41,Married,Urban,2,Default
+113142,34503,100098,120,1,Self-Employed,Not Graduate,21,Single,Semiurban,1,Non-Default
+95642,73794,424313,360,1,Salaried,Graduate,35,Married,Urban,1,Default
+65612,45113,190641,360,1,Self-Employed,Not Graduate,24,Single,Semiurban,0,Non-Default
+38574,74069,297199,360,1,Business,Graduate,40,Single,Semiurban,4,Non-Default
+38524,5249,176060,180,1,Business,Not Graduate,30,Married,Urban,0,Non-Default
+25916,19201,237954,120,1,Business,Not Graduate,43,Single,Urban,4,Default
+19809,58576,251465,360,0,Salaried,Graduate,61,Married,Rural,0,Default
+136288,9686,180544,360,0,Salaried,Not Graduate,54,Single,Urban,4,Default
+53765,53363,50340,180,1,Business,Not Graduate,53,Married,Semiurban,3,Non-Default
+60106,661,225021,120,1,Salaried,Not Graduate,54,Single,Rural,1,Non-Default
+68932,44843,132302,240,1,Business,Not Graduate,59,Married,Semiurban,4,Non-Default
+72091,60963,272740,180,1,Salaried,Graduate,30,Married,Rural,3,Non-Default
+36949,42828,50138,120,1,Business,Graduate,40,Married,Urban,2,Non-Default
+52744,48604,443574,360,0,Self-Employed,Graduate,21,Married,Urban,0,Default
+123319,10526,169619,120,1,Business,Not Graduate,33,Single,Urban,2,Non-Default
+107193,68910,397520,120,0,Business,Not Graduate,21,Single,Semiurban,3,Default
+51187,25592,149931,120,0,Salaried,Graduate,25,Married,Rural,2,Default
+139454,28982,473870,240,1,Salaried,Graduate,36,Single,Semiurban,2,Default
+29489,207,206951,120,1,Salaried,Not Graduate,35,Married,Rural,3,Default
+76877,68619,393676,240,0,Salaried,Graduate,48,Married,Urban,1,Default
+64922,29328,367922,360,1,Salaried,Graduate,51,Single,Semiurban,4,Non-Default
+109074,46479,87772,240,1,Salaried,Not Graduate,43,Single,Urban,0,Non-Default
+52131,20103,108478,360,1,Self-Employed,Graduate,63,Married,Semiurban,4,Non-Default
+130765,39891,76762,360,1,Business,Not Graduate,37,Single,Urban,0,Non-Default
+88963,10754,194355,240,1,Business,Graduate,54,Married,Semiurban,4,Non-Default
+121884,72982,244994,180,0,Business,Not Graduate,33,Single,Semiurban,2,Default
+140917,55922,220492,300,1,Self-Employed,Not Graduate,34,Single,Rural,1,Non-Default
+39285,48231,367712,120,0,Business,Not Graduate,31,Single,Urban,2,Default
+52626,29301,397234,300,0,Self-Employed,Not Graduate,48,Single,Rural,1,Default
+34198,62711,332363,120,1,Self-Employed,Not Graduate,62,Single,Rural,3,Non-Default
+30254,41323,369313,120,1,Self-Employed,Graduate,52,Married,Urban,0,Non-Default
+59238,18752,124965,360,1,Business,Graduate,55,Single,Semiurban,0,Non-Default
+16252,13395,227912,120,1,Self-Employed,Graduate,51,Single,Rural,3,Default
+54764,56273,225767,120,1,Business,Not Graduate,37,Married,Urban,4,Non-Default
+92709,4895,286281,240,0,Business,Graduate,29,Married,Semiurban,3,Default
+68682,76559,134754,300,0,Salaried,Not Graduate,30,Married,Rural,3,Default
+74494,10699,127988,240,0,Salaried,Not Graduate,28,Single,Rural,1,Default
+96317,65061,200023,120,0,Self-Employed,Graduate,41,Single,Rural,3,Default
+80215,9715,182379,360,1,Self-Employed,Not Graduate,33,Married,Semiurban,0,Non-Default
+93587,19169,130388,240,1,Business,Graduate,25,Married,Rural,2,Non-Default
+21949,16163,402912,240,0,Self-Employed,Not Graduate,26,Married,Semiurban,1,Default
+70393,5782,347572,180,1,Self-Employed,Not Graduate,50,Married,Rural,1,Non-Default
+40934,35585,289779,120,1,Business,Graduate,51,Single,Urban,4,Non-Default
+90745,30682,404165,360,1,Self-Employed,Not Graduate,37,Single,Rural,2,Default
+109456,47864,430562,240,0,Self-Employed,Graduate,31,Single,Urban,1,Default
+68413,55114,256846,240,0,Business,Not Graduate,40,Single,Urban,3,Default
+112239,38067,220047,360,0,Business,Graduate,29,Single,Urban,1,Default
+57318,42685,182212,120,0,Salaried,Not Graduate,22,Married,Semiurban,1,Default
+85390,18073,468058,180,1,Business,Graduate,57,Single,Urban,1,Default
+58088,36035,338565,240,1,Salaried,Graduate,21,Married,Rural,4,Non-Default
+118196,64977,313852,180,1,Self-Employed,Not Graduate,24,Married,Semiurban,1,Non-Default
+70479,65450,446846,300,1,Business,Graduate,56,Married,Urban,1,Default
+34963,10382,462811,120,1,Business,Not Graduate,45,Single,Semiurban,4,Default
+70123,4437,126021,300,1,Business,Not Graduate,23,Married,Semiurban,2,Non-Default
+140911,70971,209380,300,0,Self-Employed,Graduate,29,Single,Semiurban,0,Default
+117468,64612,94789,300,1,Salaried,Graduate,42,Married,Rural,4,Non-Default
+88477,61929,498906,120,1,Self-Employed,Graduate,43,Single,Urban,4,Default
+29388,12329,76086,120,0,Self-Employed,Graduate,32,Married,Semiurban,1,Default
+20569,25169,329003,360,0,Business,Graduate,30,Single,Semiurban,1,Default
+84836,34594,57684,180,1,Salaried,Not Graduate,54,Married,Semiurban,0,Non-Default
+119573,76957,141088,180,1,Self-Employed,Graduate,63,Married,Urban,1,Non-Default
+60002,60631,444423,360,1,Business,Not Graduate,30,Married,Semiurban,3,Default
+39071,45033,96099,360,1,Self-Employed,Graduate,50,Married,Semiurban,1,Non-Default
+73243,63133,116093,300,1,Self-Employed,Graduate,42,Single,Rural,1,Non-Default
+140827,73165,210761,360,0,Business,Graduate,26,Single,Urban,3,Default
+123215,73861,360795,240,1,Business,Not Graduate,22,Single,Rural,0,Non-Default
+116570,52290,63893,180,0,Salaried,Graduate,50,Married,Urban,3,Default
+84724,31750,116418,360,0,Self-Employed,Not Graduate,22,Married,Urban,4,Default
+130359,40461,175074,240,1,Business,Not Graduate,52,Married,Urban,3,Non-Default
+90697,73800,415209,240,1,Business,Not Graduate,62,Married,Rural,2,Default
+43732,78222,180351,240,1,Salaried,Graduate,36,Married,Rural,4,Non-Default
+136465,24226,241083,240,1,Salaried,Not Graduate,32,Married,Rural,1,Non-Default
+72108,6721,88635,300,1,Business,Graduate,21,Single,Rural,4,Non-Default
+126195,56154,499331,240,1,Salaried,Not Graduate,28,Single,Semiurban,0,Default
+118081,20609,145071,300,0,Business,Graduate,33,Single,Semiurban,0,Default
+51668,52130,390662,300,0,Self-Employed,Not Graduate,35,Single,Semiurban,3,Default
+38061,72909,418377,240,1,Salaried,Graduate,64,Single,Urban,4,Default
+94252,55249,415795,180,1,Self-Employed,Graduate,28,Single,Semiurban,1,Default
+54749,48895,122805,240,1,Self-Employed,Graduate,30,Single,Urban,0,Non-Default
+145560,5656,471280,240,1,Self-Employed,Not Graduate,25,Single,Rural,1,Default
+119680,74520,434957,240,1,Business,Not Graduate,39,Married,Urban,2,Default
+66745,63740,391207,180,0,Self-Employed,Graduate,58,Married,Urban,0,Default
+123464,64309,314598,120,1,Self-Employed,Not Graduate,31,Married,Semiurban,3,Non-Default
+106865,29984,333022,120,1,Self-Employed,Not Graduate,63,Married,Rural,2,Non-Default
+127428,73822,232170,300,1,Business,Not Graduate,40,Married,Rural,4,Non-Default
+38624,5901,243226,300,1,Self-Employed,Not Graduate,40,Married,Semiurban,1,Non-Default
+38321,31552,194063,180,1,Self-Employed,Not Graduate,41,Married,Rural,0,Non-Default
+37574,31055,118344,360,1,Salaried,Not Graduate,38,Single,Rural,2,Non-Default
+133831,37685,417090,120,1,Business,Not Graduate,30,Single,Rural,2,Default
+110257,73965,86593,300,1,Self-Employed,Graduate,54,Married,Semiurban,0,Non-Default
+79291,14716,86304,120,1,Salaried,Graduate,46,Single,Rural,4,Non-Default
+142600,11138,473602,180,1,Business,Not Graduate,50,Single,Urban,4,Default
+65428,35298,236292,180,1,Business,Graduate,29,Single,Urban,3,Non-Default
+146374,51112,163613,360,0,Business,Graduate,51,Single,Rural,4,Default
+146127,23429,250410,360,1,Business,Graduate,62,Single,Semiurban,3,Non-Default
+126317,50200,464299,180,1,Business,Not Graduate,24,Married,Semiurban,2,Default
+142449,71308,68354,300,1,Business,Not Graduate,26,Single,Semiurban,0,Non-Default
+43699,48244,334334,120,1,Self-Employed,Not Graduate,34,Married,Rural,4,Non-Default
+88686,17347,56142,240,1,Self-Employed,Not Graduate,24,Married,Rural,3,Non-Default
+82661,16920,471614,360,1,Self-Employed,Not Graduate,46,Married,Urban,2,Default
+59247,31822,233043,240,1,Self-Employed,Graduate,59,Single,Semiurban,4,Non-Default
+120113,46659,354006,300,1,Salaried,Not Graduate,37,Married,Urban,1,Non-Default
+19621,40108,234482,360,0,Self-Employed,Graduate,39,Married,Urban,2,Default
+33030,7967,200575,240,1,Business,Not Graduate,26,Married,Semiurban,4,Non-Default
+97838,11871,175438,300,0,Self-Employed,Graduate,49,Married,Rural,2,Default
+99717,77452,98456,120,1,Self-Employed,Not Graduate,31,Single,Rural,0,Non-Default
+53638,74270,150167,300,1,Business,Not Graduate,36,Married,Urban,0,Non-Default
+82067,33613,394179,360,1,Self-Employed,Not Graduate,50,Married,Urban,0,Non-Default
+133033,28179,320160,180,1,Self-Employed,Not Graduate,45,Married,Urban,1,Non-Default
+120977,52188,314528,120,1,Self-Employed,Not Graduate,60,Married,Urban,0,Non-Default
+103869,55099,243392,240,0,Salaried,Not Graduate,31,Single,Semiurban,1,Default
+120186,35262,458288,360,1,Self-Employed,Graduate,27,Married,Urban,0,Default
+49674,78213,152239,180,1,Business,Not Graduate,46,Married,Urban,2,Non-Default
+61271,18268,161431,300,0,Business,Graduate,42,Married,Rural,4,Default
+88688,77866,392162,180,0,Self-Employed,Not Graduate,45,Married,Rural,4,Default
+126076,60545,90510,360,1,Self-Employed,Graduate,39,Married,Rural,0,Non-Default
+16062,72146,230005,360,1,Self-Employed,Graduate,51,Married,Semiurban,4,Default
+65448,71966,333970,180,1,Business,Graduate,46,Single,Semiurban,0,Non-Default
+110462,39922,380170,300,1,Business,Graduate,62,Married,Rural,0,Non-Default
+62915,79364,171668,180,1,Salaried,Graduate,61,Single,Rural,3,Non-Default
+19632,42913,292700,360,1,Salaried,Graduate,56,Single,Urban,3,Default
+119592,55677,468734,360,1,Salaried,Not Graduate,43,Married,Urban,3,Default
+149668,49841,74045,240,1,Business,Graduate,33,Single,Semiurban,1,Non-Default
+124779,46332,231948,240,1,Salaried,Not Graduate,45,Married,Semiurban,3,Non-Default
+123099,25032,140102,120,1,Self-Employed,Not Graduate,22,Single,Urban,0,Non-Default
+22561,37846,364063,360,1,Self-Employed,Graduate,22,Married,Rural,2,Default
+97152,59474,149441,240,1,Business,Graduate,36,Single,Urban,3,Non-Default
+140036,44936,208175,180,0,Salaried,Not Graduate,29,Single,Semiurban,3,Default
+139049,29794,299877,300,1,Self-Employed,Graduate,48,Married,Semiurban,2,Non-Default
+41734,61588,479404,180,1,Business,Graduate,33,Single,Urban,0,Default
+41069,70984,186917,300,1,Salaried,Graduate,55,Single,Urban,1,Non-Default
+27910,50331,267770,240,1,Self-Employed,Graduate,61,Single,Urban,3,Default
+88479,28141,479890,120,1,Salaried,Graduate,33,Single,Semiurban,2,Default
+96264,9074,168325,180,0,Business,Graduate,51,Single,Rural,0,Default
+38275,6406,69337,180,1,Salaried,Graduate,41,Married,Urban,4,Non-Default
+87274,23291,203385,180,1,Business,Not Graduate,52,Single,Semiurban,1,Non-Default
+115776,41568,470159,300,1,Salaried,Graduate,54,Single,Semiurban,2,Default
+63447,46851,390093,240,1,Self-Employed,Not Graduate,28,Married,Semiurban,2,Non-Default
+141394,54823,312420,180,1,Business,Not Graduate,61,Married,Urban,2,Non-Default
+90703,23312,363295,180,1,Business,Not Graduate,22,Married,Urban,3,Non-Default
+91090,43108,460827,120,1,Business,Not Graduate,58,Single,Rural,4,Default
+32260,66918,193016,120,1,Salaried,Graduate,52,Single,Semiurban,1,Non-Default
+127581,34171,365031,240,1,Salaried,Not Graduate,60,Single,Urban,0,Non-Default
+18812,41779,131442,240,1,Self-Employed,Not Graduate,48,Single,Semiurban,0,Default
+131148,68828,99847,360,0,Business,Not Graduate,57,Married,Semiurban,4,Default
+131421,12411,108653,120,1,Business,Not Graduate,61,Married,Rural,2,Non-Default
+16605,57009,267144,360,1,Salaried,Not Graduate,21,Single,Urban,2,Default
+87303,15422,303661,300,1,Salaried,Graduate,61,Single,Urban,2,Non-Default
+91125,42468,368766,360,1,Self-Employed,Graduate,30,Single,Semiurban,2,Non-Default
+139040,32371,339954,180,1,Self-Employed,Not Graduate,24,Single,Semiurban,2,Non-Default
+19324,57022,127842,360,0,Salaried,Graduate,55,Married,Rural,4,Default
+91323,71229,434369,240,1,Business,Graduate,30,Married,Rural,3,Default
+24111,51196,322647,300,1,Self-Employed,Not Graduate,31,Single,Rural,1,Default
+31389,26715,134761,180,1,Salaried,Not Graduate,34,Married,Rural,2,Non-Default
+137177,27605,480192,360,0,Salaried,Not Graduate,58,Single,Rural,3,Default
+56427,31174,438583,300,1,Business,Graduate,32,Single,Rural,0,Default
+137883,9956,323734,300,1,Salaried,Not Graduate,37,Married,Semiurban,4,Non-Default
+146189,76373,191958,180,0,Salaried,Graduate,36,Single,Rural,3,Default
+140808,69252,456082,360,1,Self-Employed,Graduate,55,Married,Semiurban,2,Default
+127221,61949,378768,300,0,Salaried,Graduate,22,Single,Semiurban,2,Default
+28234,62646,213864,300,1,Salaried,Not Graduate,31,Married,Urban,2,Default
+68441,70017,452980,120,1,Self-Employed,Graduate,61,Single,Semiurban,3,Default
+15846,63037,306910,300,1,Business,Not Graduate,23,Married,Semiurban,2,Default
+25954,6548,170356,120,1,Business,Not Graduate,49,Single,Rural,3,Default
+94239,73294,267228,360,1,Self-Employed,Not Graduate,38,Single,Semiurban,2,Non-Default
+61514,23177,92727,360,0,Self-Employed,Not Graduate,40,Married,Rural,0,Default
+103236,24022,390615,360,0,Business,Not Graduate,34,Single,Rural,0,Default
+112579,5542,58068,240,1,Business,Graduate,54,Married,Rural,1,Non-Default
+57101,60428,166923,360,1,Business,Graduate,51,Married,Urban,2,Non-Default
+79323,22740,450511,300,1,Business,Graduate,60,Single,Rural,2,Default
+106922,59353,484376,180,1,Business,Graduate,62,Single,Semiurban,3,Default
+142534,56532,61390,120,1,Self-Employed,Graduate,38,Single,Rural,3,Non-Default
+82584,16052,156752,240,1,Salaried,Not Graduate,50,Single,Rural,2,Non-Default
+119537,47076,463347,360,1,Business,Not Graduate,45,Married,Rural,1,Default
+93477,53420,406898,360,1,Business,Graduate,39,Single,Urban,2,Default
+57533,671,388113,180,1,Salaried,Graduate,28,Single,Semiurban,3,Non-Default
+16828,163,196110,180,0,Salaried,Graduate,48,Single,Urban,2,Default
+16917,41424,495543,240,1,Salaried,Not Graduate,28,Married,Semiurban,3,Default
+35618,53744,274790,120,0,Salaried,Not Graduate,51,Single,Urban,2,Default
+47254,70331,389208,360,1,Salaried,Not Graduate,23,Married,Semiurban,4,Non-Default
+120292,10634,71281,240,1,Salaried,Graduate,23,Single,Urban,3,Non-Default
+62362,4798,104189,300,1,Self-Employed,Graduate,64,Married,Rural,1,Non-Default
+35128,22420,312093,300,1,Salaried,Graduate,42,Single,Urban,4,Non-Default
+138781,29300,360655,240,1,Salaried,Graduate,37,Single,Urban,2,Non-Default
+80545,10749,172115,360,1,Self-Employed,Not Graduate,56,Married,Rural,3,Non-Default
+97180,25121,58605,240,0,Salaried,Graduate,37,Single,Rural,4,Default
+102958,37487,412462,360,0,Business,Graduate,34,Single,Semiurban,1,Default
+148291,33361,444597,180,0,Business,Graduate,29,Single,Semiurban,3,Default
+54809,21223,331954,240,1,Salaried,Not Graduate,50,Married,Semiurban,4,Non-Default
+131748,72930,299415,360,1,Self-Employed,Not Graduate,41,Single,Urban,4,Non-Default
+20287,14056,205394,240,1,Business,Graduate,32,Married,Semiurban,4,Default
+23512,28380,91869,240,1,Self-Employed,Not Graduate,57,Married,Urban,0,Default
+147414,26035,82955,360,1,Business,Not Graduate,52,Married,Urban,2,Non-Default
+123872,30620,111388,360,0,Salaried,Not Graduate,31,Single,Semiurban,3,Default
+108070,19877,291324,120,1,Self-Employed,Not Graduate,40,Married,Semiurban,3,Non-Default
+94767,55316,60207,240,1,Self-Employed,Not Graduate,55,Married,Urban,3,Non-Default
+112829,64041,268401,300,1,Self-Employed,Graduate,31,Single,Rural,4,Non-Default
+57078,53352,209292,240,1,Business,Graduate,28,Married,Rural,2,Non-Default
+121288,30911,255157,240,0,Business,Graduate,24,Married,Urban,1,Default
+98524,32784,72031,360,0,Business,Not Graduate,47,Single,Semiurban,3,Default
+27219,3191,392951,240,1,Salaried,Not Graduate,64,Single,Urban,2,Default
+15235,33160,121312,240,1,Business,Not Graduate,60,Married,Urban,2,Default
+57929,64641,109766,300,1,Salaried,Not Graduate,58,Single,Semiurban,0,Non-Default
+142309,49723,193521,360,1,Self-Employed,Graduate,50,Single,Rural,3,Non-Default
+82444,3631,401977,240,1,Self-Employed,Graduate,64,Single,Urban,4,Default
+116834,6172,237771,180,1,Salaried,Graduate,47,Married,Rural,2,Non-Default
+99555,42080,287199,120,1,Business,Graduate,41,Married,Rural,2,Non-Default
+88698,20281,286731,300,1,Salaried,Graduate,40,Single,Semiurban,1,Non-Default
+139450,28671,285841,240,1,Self-Employed,Graduate,24,Married,Urban,0,Non-Default
+58925,51431,161041,180,1,Self-Employed,Not Graduate,31,Single,Urban,2,Non-Default
+102388,28602,166185,240,0,Salaried,Not Graduate,33,Single,Rural,2,Default
+23007,51399,227164,240,1,Business,Graduate,29,Single,Rural,4,Default
+73596,23472,60350,360,1,Business,Not Graduate,24,Single,Semiurban,4,Non-Default
+136101,49230,277230,360,1,Salaried,Graduate,32,Single,Rural,1,Non-Default
+103861,73616,413003,360,1,Salaried,Graduate,29,Married,Semiurban,1,Default
+101740,7099,311570,180,0,Business,Not Graduate,33,Married,Urban,1,Default
+30524,25431,118487,240,1,Self-Employed,Graduate,46,Married,Semiurban,4,Non-Default
+146149,56492,198694,120,1,Salaried,Graduate,58,Married,Rural,4,Non-Default
+140501,47684,173853,300,1,Business,Graduate,62,Single,Urban,0,Non-Default
+35611,30111,365261,360,1,Business,Not Graduate,33,Single,Semiurban,3,Non-Default
+29060,63936,285062,360,1,Self-Employed,Not Graduate,59,Married,Urban,3,Default
+58303,22614,283077,240,1,Self-Employed,Not Graduate,48,Married,Semiurban,0,Non-Default
+54711,41991,413228,240,1,Self-Employed,Not Graduate,39,Single,Rural,3,Default
+88340,70476,73782,180,1,Self-Employed,Graduate,44,Single,Rural,4,Non-Default
+117974,60920,340598,180,1,Self-Employed,Not Graduate,39,Single,Urban,3,Non-Default
+82728,63530,380048,360,1,Salaried,Not Graduate,33,Married,Urban,4,Non-Default
+26246,36224,179936,240,1,Business,Not Graduate,33,Single,Urban,0,Default
+142796,7788,458808,120,1,Salaried,Graduate,48,Single,Semiurban,1,Default
+107263,28082,203245,300,1,Salaried,Not Graduate,22,Married,Rural,0,Non-Default
+26302,76816,476420,240,1,Salaried,Not Graduate,30,Married,Urban,3,Default
+82506,16531,478812,240,1,Salaried,Graduate,42,Married,Urban,4,Default
+56157,44857,477540,180,1,Salaried,Graduate,33,Single,Urban,3,Default
+69917,10142,172258,300,1,Self-Employed,Graduate,29,Single,Semiurban,3,Non-Default
+111646,48355,161668,360,1,Self-Employed,Graduate,53,Married,Urban,1,Non-Default
+98122,9866,436328,240,0,Business,Not Graduate,34,Single,Urban,3,Default
+39519,70067,473966,360,1,Salaried,Graduate,40,Single,Semiurban,1,Default
+95910,64027,328710,240,1,Business,Not Graduate,35,Single,Semiurban,4,Non-Default
+135430,57906,188262,360,1,Self-Employed,Not Graduate,52,Married,Urban,4,Non-Default
+86324,28138,88333,300,1,Self-Employed,Not Graduate,53,Married,Urban,1,Non-Default
+20408,29956,434073,180,1,Self-Employed,Not Graduate,37,Single,Semiurban,0,Default
+74379,76295,261977,300,1,Salaried,Not Graduate,44,Single,Rural,4,Non-Default
+40053,5439,139571,120,1,Salaried,Graduate,50,Single,Semiurban,0,Non-Default
+146994,47241,170263,180,1,Self-Employed,Not Graduate,33,Single,Rural,4,Non-Default
+113723,42533,444805,300,1,Business,Not Graduate,36,Married,Urban,4,Default
+66356,28270,75235,120,1,Business,Not Graduate,22,Married,Urban,2,Non-Default
+25789,78815,50159,240,1,Self-Employed,Graduate,37,Single,Rural,3,Default
+112720,39279,193217,240,1,Business,Not Graduate,52,Single,Semiurban,3,Non-Default
+81656,23888,212993,360,0,Self-Employed,Not Graduate,63,Married,Urban,0,Default
+59028,17630,417003,180,1,Business,Graduate,28,Single,Rural,3,Default
+79484,61063,197309,240,1,Self-Employed,Not Graduate,23,Married,Semiurban,0,Non-Default
+47154,35144,157507,180,1,Business,Not Graduate,32,Single,Rural,4,Non-Default
+17336,52161,451460,240,1,Salaried,Graduate,40,Married,Semiurban,2,Default
+118677,77360,64743,360,1,Self-Employed,Not Graduate,36,Single,Semiurban,2,Non-Default
+82779,50979,278174,300,1,Self-Employed,Not Graduate,34,Single,Semiurban,4,Non-Default
+34029,6979,96101,360,0,Business,Not Graduate,36,Married,Semiurban,1,Default
+74201,26189,292717,120,1,Self-Employed,Not Graduate,63,Married,Rural,1,Non-Default
+47265,42600,171534,240,1,Self-Employed,Not Graduate,53,Single,Rural,3,Non-Default
+117916,59560,396371,120,1,Self-Employed,Graduate,50,Single,Rural,0,Non-Default
+61197,78040,280604,120,0,Salaried,Graduate,32,Married,Rural,2,Default
+140733,61558,237450,180,1,Salaried,Graduate,35,Married,Rural,3,Non-Default
+86907,6910,383270,240,0,Business,Not Graduate,38,Single,Semiurban,4,Default
+143876,57713,368215,120,1,Salaried,Not Graduate,48,Single,Urban,2,Non-Default
+79435,46857,252193,300,1,Business,Not Graduate,43,Married,Urban,0,Non-Default
+55631,34964,386907,120,1,Salaried,Graduate,34,Married,Rural,0,Non-Default
+144038,25227,285422,300,1,Business,Not Graduate,50,Married,Rural,1,Non-Default
+35103,5978,455453,180,1,Salaried,Not Graduate,53,Married,Urban,3,Default
+79772,17153,196721,120,1,Salaried,Not Graduate,35,Married,Semiurban,4,Non-Default
+141108,59765,218785,360,1,Business,Graduate,27,Single,Rural,2,Non-Default
+29382,39071,254535,180,1,Self-Employed,Graduate,35,Single,Semiurban,0,Default
+99291,69519,226481,300,0,Self-Employed,Not Graduate,62,Married,Urban,2,Default
+116195,9503,229838,180,1,Salaried,Not Graduate,58,Single,Urban,4,Non-Default
+149828,60703,96154,120,1,Business,Not Graduate,64,Single,Rural,2,Non-Default
+35609,64379,319160,240,1,Self-Employed,Graduate,31,Married,Semiurban,3,Non-Default
+90683,57866,491904,240,1,Business,Graduate,49,Single,Rural,1,Default
+139714,16905,401822,300,1,Self-Employed,Graduate,51,Single,Urban,2,Default
+145330,45838,424200,300,1,Business,Not Graduate,45,Single,Semiurban,1,Default
+86315,58279,104238,240,1,Salaried,Graduate,44,Married,Rural,4,Non-Default
+92834,26806,370752,300,0,Business,Not Graduate,39,Married,Rural,1,Default
+141205,45000,139081,180,1,Self-Employed,Not Graduate,22,Single,Rural,2,Non-Default
+29153,22168,297644,360,1,Salaried,Graduate,42,Single,Urban,2,Default
+91325,70119,475113,360,1,Business,Not Graduate,40,Single,Rural,0,Default
+70318,38714,363105,180,0,Self-Employed,Graduate,53,Single,Semiurban,2,Default
+146886,54093,249775,360,1,Salaried,Not Graduate,28,Single,Rural,1,Non-Default
+130033,55419,487973,120,1,Business,Not Graduate,45,Single,Urban,0,Default
+91077,49145,339061,180,1,Self-Employed,Graduate,29,Married,Rural,2,Non-Default
+105474,77425,465952,300,1,Business,Not Graduate,54,Single,Urban,2,Default
+148515,77811,340134,180,1,Business,Not Graduate,43,Single,Urban,4,Non-Default
+88319,2461,112551,240,1,Salaried,Not Graduate,25,Married,Semiurban,0,Non-Default
+140885,14291,260695,300,1,Salaried,Not Graduate,45,Single,Semiurban,4,Non-Default
+124777,46804,203512,240,1,Self-Employed,Not Graduate,28,Single,Rural,4,Non-Default
+32368,76971,216277,300,0,Salaried,Not Graduate,36,Single,Urban,4,Default
+106751,64946,130811,360,1,Self-Employed,Not Graduate,35,Single,Urban,3,Non-Default
+42306,61332,304840,180,1,Business,Not Graduate,21,Married,Semiurban,4,Non-Default
+52219,77794,367247,120,1,Business,Graduate,42,Single,Semiurban,1,Non-Default
+75279,30841,484843,300,1,Self-Employed,Graduate,23,Married,Rural,2,Default
+68028,48758,418266,300,1,Business,Not Graduate,58,Single,Urban,3,Default
+119263,76272,284104,240,0,Salaried,Not Graduate,34,Single,Semiurban,4,Default
+15126,37643,69008,360,0,Business,Graduate,56,Married,Rural,2,Default
+67329,50408,252346,240,1,Salaried,Not Graduate,38,Single,Urban,0,Non-Default
+42632,43950,82402,240,1,Self-Employed,Graduate,61,Married,Urban,0,Non-Default
+124945,56849,234456,360,1,Self-Employed,Graduate,38,Married,Semiurban,2,Non-Default
+70176,28044,309994,120,1,Business,Graduate,23,Married,Rural,1,Non-Default
+149869,15997,449009,240,0,Business,Not Graduate,30,Single,Semiurban,2,Default
+49560,79751,186643,240,1,Salaried,Not Graduate,59,Single,Rural,2,Non-Default
+91589,23911,459425,300,1,Salaried,Not Graduate,21,Single,Urban,3,Default
+37116,55533,163550,360,0,Business,Graduate,47,Single,Rural,0,Default
+147717,14571,486364,180,1,Business,Graduate,47,Married,Rural,0,Default
+139085,57941,141218,120,1,Self-Employed,Graduate,31,Single,Rural,4,Non-Default
+132718,58005,183296,120,1,Self-Employed,Not Graduate,25,Single,Rural,2,Non-Default
+34256,58712,229767,360,1,Self-Employed,Graduate,27,Married,Rural,2,Non-Default
+115158,43541,432923,300,1,Business,Graduate,39,Married,Semiurban,1,Default
+134719,23387,441858,300,1,Business,Not Graduate,49,Single,Rural,0,Default
+83244,48908,291060,360,1,Business,Graduate,35,Married,Rural,1,Non-Default
+71264,13057,290016,300,0,Self-Employed,Graduate,55,Married,Urban,3,Default
+72545,64028,82441,120,1,Business,Not Graduate,57,Married,Rural,4,Non-Default
+54224,55731,288038,120,1,Salaried,Not Graduate,32,Married,Urban,1,Non-Default
+112945,24858,220201,180,1,Business,Graduate,50,Married,Semiurban,0,Non-Default
+28224,48689,281324,360,1,Business,Not Graduate,40,Single,Semiurban,3,Default
+55738,44638,374512,240,1,Business,Graduate,57,Single,Rural,2,Non-Default
+78731,46486,142122,240,1,Business,Not Graduate,23,Single,Semiurban,3,Non-Default
+23070,20567,94760,180,0,Business,Graduate,29,Single,Rural,1,Default
+141161,29739,335622,180,1,Salaried,Not Graduate,61,Single,Semiurban,0,Non-Default
+23666,57804,440025,300,1,Salaried,Graduate,59,Single,Rural,1,Default
+72761,3754,383998,180,0,Business,Not Graduate,46,Single,Rural,2,Default
+51368,27044,406374,180,1,Self-Employed,Not Graduate,22,Married,Urban,2,Default
+56914,67260,397860,240,1,Business,Not Graduate,43,Single,Urban,0,Non-Default
+142738,66912,193252,300,1,Business,Not Graduate,43,Single,Urban,4,Non-Default
+82526,8706,148538,180,1,Business,Not Graduate,41,Single,Urban,3,Non-Default
+34956,8894,65372,180,1,Self-Employed,Not Graduate,36,Married,Rural,3,Non-Default
+61240,18037,341940,300,1,Self-Employed,Not Graduate,29,Single,Semiurban,2,Non-Default
+136008,51612,271035,360,1,Self-Employed,Graduate,33,Single,Rural,1,Non-Default
+109270,29725,410970,300,1,Salaried,Graduate,48,Married,Urban,1,Default
+19757,5926,432736,240,1,Self-Employed,Not Graduate,47,Single,Urban,4,Default
+34097,9496,405779,360,0,Salaried,Not Graduate,37,Single,Semiurban,1,Default
+118892,56447,161022,120,0,Salaried,Graduate,58,Married,Urban,3,Default
+85480,29806,104040,300,1,Self-Employed,Graduate,56,Single,Rural,1,Non-Default
+61163,41321,387501,240,1,Self-Employed,Not Graduate,21,Married,Rural,4,Non-Default
+34816,65095,252440,360,1,Self-Employed,Graduate,38,Single,Rural,3,Non-Default
+67853,22656,128356,300,1,Salaried,Graduate,29,Single,Rural,1,Non-Default
+111731,55147,328355,180,1,Business,Not Graduate,33,Single,Rural,3,Non-Default
+77823,49666,417570,300,1,Self-Employed,Not Graduate,60,Married,Semiurban,2,Default
+16759,38787,317986,120,1,Self-Employed,Not Graduate,35,Married,Rural,2,Default
+107374,62946,378996,300,1,Self-Employed,Graduate,63,Married,Urban,2,Non-Default
+148554,21727,437881,360,1,Salaried,Not Graduate,64,Single,Urban,1,Default
+39442,68056,358112,360,1,Salaried,Not Graduate,24,Single,Urban,4,Non-Default
+108501,3081,329652,300,0,Business,Graduate,53,Married,Urban,3,Default
+17079,34196,203077,360,1,Self-Employed,Not Graduate,44,Married,Semiurban,0,Default
+148789,36735,104575,180,1,Salaried,Graduate,56,Single,Urban,2,Non-Default
+74676,79578,200043,300,0,Business,Graduate,61,Single,Semiurban,2,Default
+105397,25498,468815,180,1,Self-Employed,Graduate,30,Single,Urban,0,Default
+87847,76865,116914,180,1,Salaried,Graduate,56,Single,Semiurban,0,Non-Default
+108607,31656,299134,240,1,Self-Employed,Graduate,40,Married,Semiurban,1,Non-Default
+79077,67695,117055,300,1,Self-Employed,Graduate,61,Single,Semiurban,3,Non-Default
+53258,37900,137697,360,1,Salaried,Not Graduate,64,Single,Urban,2,Non-Default
+134771,47701,156239,180,0,Salaried,Not Graduate,31,Single,Semiurban,4,Default
+53000,19033,285469,240,1,Salaried,Not Graduate,32,Single,Rural,1,Non-Default
+41737,10805,173106,300,1,Self-Employed,Graduate,38,Single,Rural,1,Non-Default
+26485,35851,317499,300,1,Self-Employed,Not Graduate,50,Single,Urban,4,Default
+53565,26832,366264,120,1,Business,Graduate,64,Single,Rural,4,Non-Default
+134614,63437,350486,120,1,Self-Employed,Not Graduate,57,Married,Rural,4,Non-Default
+80155,13944,52257,180,1,Salaried,Graduate,40,Married,Rural,0,Non-Default
+67487,19873,339508,120,1,Self-Employed,Not Graduate,45,Married,Urban,2,Non-Default
+144948,40372,206044,180,1,Business,Graduate,32,Single,Urban,0,Non-Default
+27342,15379,161715,360,1,Business,Not Graduate,41,Married,Rural,2,Default
+55806,36751,76654,180,1,Salaried,Graduate,45,Single,Urban,0,Non-Default
+63770,5110,261841,120,1,Salaried,Not Graduate,31,Single,Semiurban,3,Non-Default
+93623,54341,393567,360,1,Business,Graduate,29,Single,Rural,2,Non-Default
+118177,12087,341464,120,1,Business,Not Graduate,45,Single,Urban,1,Non-Default
+146026,23762,70808,180,0,Business,Not Graduate,55,Married,Urban,2,Default
+90629,9596,102389,240,1,Salaried,Not Graduate,52,Single,Rural,2,Non-Default
+135993,18313,168581,300,1,Business,Graduate,34,Single,Urban,2,Non-Default
+141944,66549,177927,120,1,Business,Graduate,21,Married,Rural,3,Non-Default
+120947,23705,84773,180,0,Salaried,Graduate,37,Married,Urban,0,Default
+41399,67364,232240,360,1,Self-Employed,Graduate,45,Married,Semiurban,1,Non-Default
+143177,73445,470963,120,1,Self-Employed,Graduate,28,Single,Rural,0,Default
+124575,78645,388540,120,1,Business,Not Graduate,25,Married,Semiurban,0,Non-Default
+125904,2023,419836,300,0,Self-Employed,Graduate,25,Single,Rural,4,Default
+45678,59796,264764,180,0,Self-Employed,Not Graduate,61,Single,Urban,3,Default
+91218,64429,107505,240,0,Self-Employed,Not Graduate,55,Married,Semiurban,4,Default
+78230,61627,398040,360,1,Self-Employed,Graduate,39,Married,Urban,3,Non-Default
+89055,33848,68135,180,1,Business,Not Graduate,43,Married,Rural,0,Non-Default
+87258,37804,140887,360,1,Self-Employed,Graduate,29,Single,Rural,0,Non-Default
+54986,15379,172118,120,0,Self-Employed,Graduate,50,Single,Rural,3,Default
+100595,59664,359521,300,1,Salaried,Graduate,36,Single,Rural,0,Non-Default
+116358,27766,204626,300,1,Business,Not Graduate,53,Single,Rural,0,Non-Default
+79929,68099,374635,240,1,Salaried,Graduate,22,Single,Semiurban,1,Non-Default
+88506,36060,498837,300,1,Salaried,Graduate,34,Single,Rural,4,Default
+49911,69122,295739,120,1,Business,Graduate,21,Married,Urban,4,Non-Default
+102127,16087,370427,240,0,Self-Employed,Not Graduate,46,Single,Semiurban,4,Default
+128453,48868,329067,180,0,Salaried,Graduate,45,Married,Urban,2,Default
+99458,23225,359735,300,1,Business,Not Graduate,36,Married,Rural,1,Non-Default
+27175,6643,112261,240,1,Self-Employed,Not Graduate,35,Married,Urban,4,Default
+134235,36727,366480,120,0,Business,Graduate,46,Married,Semiurban,4,Default
+69771,11005,386227,360,0,Salaried,Not Graduate,64,Married,Semiurban,1,Default
+142157,65697,110948,360,0,Self-Employed,Not Graduate,36,Single,Semiurban,0,Default
+136300,16029,290891,120,1,Self-Employed,Graduate,34,Single,Urban,4,Non-Default
+101925,14226,214074,120,1,Business,Graduate,49,Single,Semiurban,0,Non-Default
+81358,63646,338816,360,1,Self-Employed,Graduate,44,Single,Urban,4,Non-Default
+62057,60603,316357,240,1,Salaried,Not Graduate,35,Married,Rural,3,Non-Default
+21150,28731,191365,360,1,Salaried,Graduate,39,Married,Rural,2,Default
+19425,68926,499076,120,1,Salaried,Not Graduate,28,Married,Urban,4,Default
+31032,5997,112507,300,1,Business,Not Graduate,54,Single,Semiurban,3,Non-Default
+17198,55506,107134,180,1,Self-Employed,Not Graduate,22,Single,Urban,1,Default
+133865,78229,183172,300,0,Self-Employed,Not Graduate,47,Single,Urban,3,Default
+38236,49815,291225,300,1,Self-Employed,Not Graduate,30,Single,Urban,1,Non-Default
+102955,42092,243069,120,1,Salaried,Graduate,55,Married,Rural,4,Non-Default
+118145,62539,340316,360,1,Self-Employed,Graduate,43,Married,Urban,1,Non-Default
+109914,66077,332276,240,1,Salaried,Not Graduate,28,Single,Rural,3,Non-Default
+117870,21817,298933,300,1,Self-Employed,Not Graduate,48,Single,Urban,2,Non-Default
+131243,37861,330343,360,1,Salaried,Graduate,43,Married,Rural,0,Non-Default
+29596,13428,86609,240,1,Self-Employed,Graduate,24,Married,Urban,0,Default
+147351,43934,224037,300,1,Business,Not Graduate,34,Married,Urban,2,Non-Default
+126496,10258,189088,240,1,Business,Not Graduate,62,Married,Semiurban,0,Non-Default
+145273,57775,482995,360,1,Salaried,Graduate,49,Single,Semiurban,4,Default
+135674,5469,344025,180,0,Salaried,Graduate,21,Married,Urban,4,Default
+135307,28854,263666,360,1,Self-Employed,Not Graduate,24,Married,Urban,3,Non-Default
+34063,6256,336616,120,1,Self-Employed,Graduate,52,Married,Urban,3,Non-Default
+82642,76256,232885,240,0,Business,Graduate,53,Married,Urban,1,Default
+105093,33937,281440,180,1,Self-Employed,Not Graduate,46,Single,Semiurban,3,Non-Default
+50954,1651,307803,240,1,Salaried,Not Graduate,37,Single,Rural,4,Non-Default
+42856,50288,217093,240,1,Salaried,Not Graduate,59,Single,Urban,3,Non-Default
+17573,25051,366275,300,1,Salaried,Graduate,43,Single,Semiurban,0,Default
+50367,27386,205159,120,1,Salaried,Not Graduate,52,Single,Urban,1,Non-Default
+114608,75054,62828,240,0,Salaried,Graduate,35,Single,Urban,1,Default
+75774,16184,408808,360,1,Business,Not Graduate,33,Married,Rural,4,Default
+38752,33787,182473,360,1,Business,Not Graduate,22,Married,Urban,3,Non-Default
+70029,21621,327337,300,1,Salaried,Graduate,39,Married,Urban,0,Non-Default
+145282,75564,273461,120,0,Self-Employed,Graduate,44,Married,Rural,3,Default
+66693,77984,488080,120,0,Salaried,Not Graduate,44,Single,Rural,2,Default
+131739,59792,463523,360,1,Business,Not Graduate,31,Married,Rural,3,Default
+70961,45253,414662,180,1,Salaried,Graduate,42,Single,Rural,4,Default
+141678,34051,331755,300,1,Business,Not Graduate,35,Married,Semiurban,3,Non-Default
+89532,49811,224863,300,1,Business,Graduate,30,Married,Semiurban,1,Non-Default
+96994,30447,455166,360,1,Salaried,Graduate,61,Married,Semiurban,0,Default
+71133,30254,388384,360,1,Salaried,Not Graduate,47,Single,Urban,4,Non-Default
+76268,57418,289719,180,1,Self-Employed,Graduate,29,Married,Rural,2,Non-Default
+46653,14472,258475,180,1,Business,Graduate,48,Single,Rural,0,Non-Default
+136829,3471,314889,120,0,Self-Employed,Graduate,21,Single,Semiurban,0,Default
+143377,8329,367387,300,1,Salaried,Not Graduate,37,Married,Urban,1,Non-Default
+16622,34865,316010,300,0,Business,Graduate,51,Single,Urban,1,Default
+63756,46850,213317,360,1,Self-Employed,Not Graduate,64,Single,Urban,1,Non-Default
+55809,54220,487940,120,1,Self-Employed,Not Graduate,30,Married,Semiurban,4,Default
+31725,6397,440825,300,1,Self-Employed,Not Graduate,57,Married,Urban,3,Default
+66226,35525,121354,120,0,Salaried,Graduate,49,Married,Urban,0,Default
+96182,53072,101374,120,1,Salaried,Graduate,38,Married,Urban,3,Non-Default
+44402,23284,164397,360,0,Salaried,Not Graduate,58,Married,Rural,3,Default
+19263,61330,298552,120,1,Business,Not Graduate,59,Married,Semiurban,1,Default
+62924,25122,436721,180,0,Salaried,Graduate,26,Single,Rural,3,Default
+89182,70553,473332,180,0,Business,Not Graduate,60,Married,Rural,0,Default
+50737,62812,393173,240,1,Self-Employed,Not Graduate,32,Married,Semiurban,0,Non-Default
+116332,7999,405718,360,0,Self-Employed,Graduate,34,Single,Rural,2,Default
+104563,22436,463663,240,1,Salaried,Not Graduate,64,Married,Urban,4,Default
+143575,42963,342575,180,1,Self-Employed,Graduate,30,Single,Urban,3,Non-Default
+116371,2096,461124,240,0,Salaried,Graduate,40,Married,Urban,4,Default
+53709,25279,79336,360,1,Business,Not Graduate,35,Married,Urban,4,Non-Default
+36172,26201,353136,360,1,Self-Employed,Graduate,51,Single,Semiurban,4,Non-Default
+26555,19715,105350,120,1,Salaried,Graduate,27,Married,Rural,4,Default
+68276,29309,119561,300,0,Self-Employed,Graduate,61,Single,Rural,0,Default
+72492,15078,364099,120,1,Self-Employed,Not Graduate,30,Married,Urban,3,Non-Default
+104599,56614,111240,360,0,Salaried,Not Graduate,30,Married,Urban,2,Default
+26046,5105,201165,180,1,Self-Employed,Not Graduate,59,Single,Rural,4,Default
+131021,2839,449371,180,1,Self-Employed,Graduate,48,Married,Semiurban,2,Default
+19853,68920,96607,120,1,Self-Employed,Graduate,50,Married,Rural,0,Default
+135900,43619,476703,360,1,Self-Employed,Not Graduate,57,Single,Urban,0,Default
+74129,42821,236740,180,1,Business,Not Graduate,23,Married,Urban,1,Non-Default
+129130,13493,464179,360,1,Self-Employed,Graduate,63,Single,Semiurban,4,Default
+136789,17069,231196,180,0,Self-Employed,Not Graduate,35,Married,Rural,1,Default
+53890,7531,365014,360,1,Salaried,Not Graduate,41,Single,Semiurban,2,Non-Default
+81017,37051,499763,240,1,Business,Not Graduate,57,Married,Semiurban,3,Default
+147596,7736,114110,360,1,Salaried,Not Graduate,32,Single,Urban,1,Non-Default
+115424,7710,234626,360,1,Salaried,Not Graduate,24,Single,Rural,0,Non-Default
+30048,67155,202008,120,1,Salaried,Graduate,29,Married,Urban,4,Non-Default
+69912,13975,429039,240,0,Business,Not Graduate,59,Married,Rural,2,Default
+49008,62424,54426,300,1,Salaried,Not Graduate,62,Single,Urban,0,Non-Default
+146132,45603,269911,120,0,Salaried,Graduate,48,Married,Urban,3,Default
+98559,23252,339750,300,1,Salaried,Graduate,43,Single,Rural,4,Non-Default
+70337,1431,491048,180,1,Self-Employed,Graduate,60,Married,Rural,3,Default
+125616,74603,78151,300,1,Salaried,Graduate,64,Married,Urban,3,Non-Default
+28350,37481,323452,360,1,Business,Not Graduate,42,Single,Rural,4,Default
+39354,9557,290853,300,1,Business,Not Graduate,44,Single,Urban,4,Non-Default
+60186,74971,304595,120,0,Self-Employed,Not Graduate,46,Married,Rural,3,Default
+43145,162,226743,120,1,Business,Not Graduate,50,Married,Urban,2,Non-Default
+101123,34742,140306,300,0,Business,Graduate,53,Married,Urban,4,Default
+35581,19675,275180,120,1,Self-Employed,Graduate,36,Married,Urban,0,Non-Default
+103929,73997,419128,120,1,Salaried,Not Graduate,42,Married,Semiurban,1,Default
+38051,17015,52204,300,0,Self-Employed,Not Graduate,63,Single,Rural,2,Default
+66474,50057,142769,240,1,Salaried,Not Graduate,38,Married,Urban,4,Non-Default
+106748,32591,137265,240,1,Salaried,Not Graduate,27,Married,Semiurban,4,Non-Default
+140995,9833,343275,180,1,Business,Graduate,46,Single,Urban,2,Non-Default
+84626,7896,102428,120,1,Self-Employed,Not Graduate,28,Single,Semiurban,1,Non-Default
+21960,32972,83870,300,0,Business,Graduate,26,Single,Urban,3,Default
+51408,49733,153547,120,0,Business,Graduate,50,Married,Urban,0,Default
+109006,41800,285990,360,1,Salaried,Graduate,59,Single,Semiurban,4,Non-Default
+72134,5347,99067,120,1,Business,Graduate,43,Single,Semiurban,1,Non-Default
+147413,59063,288083,120,0,Self-Employed,Not Graduate,52,Single,Rural,0,Default
+105327,2643,162217,240,1,Business,Not Graduate,42,Single,Rural,2,Non-Default
+146410,40785,464823,300,0,Business,Not Graduate,62,Married,Semiurban,4,Default
+26344,18681,468184,120,1,Salaried,Not Graduate,63,Married,Rural,3,Default
+147822,50026,148934,240,1,Self-Employed,Graduate,29,Married,Semiurban,2,Non-Default
+82957,15892,192980,180,1,Business,Graduate,51,Single,Rural,4,Non-Default
+120423,47299,469639,240,1,Salaried,Graduate,27,Single,Urban,1,Default
+73053,17073,386851,240,1,Business,Not Graduate,29,Single,Rural,0,Non-Default
+92454,30682,259329,240,0,Self-Employed,Graduate,33,Single,Urban,0,Default
+105600,14289,307354,120,0,Business,Graduate,23,Single,Urban,4,Default
+137732,7927,111215,120,1,Business,Graduate,55,Single,Rural,2,Non-Default
+52641,48330,236907,180,1,Salaried,Graduate,53,Married,Semiurban,3,Non-Default
+44711,66707,361573,360,1,Business,Not Graduate,41,Married,Urban,1,Non-Default
+85342,77454,394296,360,1,Salaried,Graduate,51,Single,Urban,4,Non-Default
+121896,65428,158048,360,1,Self-Employed,Graduate,54,Married,Rural,1,Non-Default
+102833,50601,219530,180,0,Business,Not Graduate,52,Single,Semiurban,0,Default
+71276,77465,227241,360,1,Self-Employed,Not Graduate,55,Single,Semiurban,3,Non-Default
+34541,2539,188731,360,1,Self-Employed,Not Graduate,35,Married,Rural,1,Non-Default
+109457,22669,289977,240,1,Business,Graduate,52,Single,Semiurban,4,Non-Default
+59813,70968,389384,120,1,Salaried,Graduate,26,Married,Rural,3,Non-Default
+39070,20644,476009,120,0,Self-Employed,Graduate,41,Single,Rural,2,Default
+95559,18745,163688,240,1,Self-Employed,Graduate,53,Single,Rural,4,Non-Default
+56786,28228,358617,240,1,Business,Not Graduate,52,Married,Urban,1,Non-Default
+51062,34521,408906,240,1,Business,Graduate,39,Single,Urban,3,Default
+66571,26928,270460,120,0,Business,Graduate,53,Single,Urban,4,Default
+40510,18322,419100,360,0,Business,Not Graduate,48,Single,Rural,3,Default
+34426,57714,430596,240,1,Business,Not Graduate,51,Married,Urban,3,Default
+52265,62292,236823,180,1,Business,Not Graduate,41,Single,Urban,3,Non-Default
+81150,29055,438455,240,1,Salaried,Graduate,54,Single,Urban,1,Default
+102312,42891,259987,300,1,Self-Employed,Graduate,35,Single,Rural,4,Non-Default
+104613,6588,497470,240,1,Salaried,Graduate,34,Married,Rural,0,Default
+89910,6304,319150,120,1,Salaried,Graduate,39,Married,Rural,0,Non-Default
+67375,7345,299243,240,1,Business,Graduate,63,Married,Urban,1,Non-Default
+136826,29300,124218,300,1,Self-Employed,Not Graduate,35,Married,Semiurban,1,Non-Default
+50435,24259,246416,180,1,Salaried,Not Graduate,26,Married,Urban,3,Non-Default
+111443,15352,477056,360,1,Business,Graduate,29,Single,Urban,4,Default
+149055,33365,82430,240,0,Business,Graduate,57,Married,Rural,4,Default
+38510,19446,73091,300,0,Self-Employed,Graduate,40,Married,Rural,2,Default
+109071,2336,307125,300,1,Salaried,Graduate,54,Single,Urban,2,Non-Default
+21640,62032,476199,180,1,Salaried,Graduate,58,Married,Urban,0,Default
+59547,75415,73989,120,1,Salaried,Not Graduate,46,Single,Semiurban,2,Non-Default
+69620,7521,125451,240,0,Business,Not Graduate,38,Married,Semiurban,2,Default
+130608,71707,68990,300,1,Self-Employed,Not Graduate,48,Single,Rural,0,Non-Default
+22564,23481,402414,180,1,Self-Employed,Graduate,29,Single,Semiurban,0,Default
+128824,18474,392504,360,0,Salaried,Graduate,52,Married,Semiurban,2,Default
+94273,46760,300541,300,1,Business,Not Graduate,26,Married,Rural,4,Non-Default
+89859,55718,348225,180,1,Salaried,Not Graduate,34,Single,Semiurban,2,Non-Default
+125017,44629,192105,120,1,Self-Employed,Graduate,48,Single,Urban,3,Non-Default
+138618,45232,420416,120,0,Business,Not Graduate,44,Single,Semiurban,3,Default
+140341,67169,328385,300,0,Salaried,Not Graduate,33,Single,Rural,3,Default
+44430,50669,174932,300,1,Salaried,Graduate,63,Single,Urban,1,Non-Default
+42788,78021,318083,240,0,Business,Not Graduate,32,Single,Semiurban,3,Default
+84346,69184,163000,180,1,Self-Employed,Not Graduate,39,Single,Urban,4,Non-Default
+111122,47945,228634,300,0,Business,Not Graduate,41,Married,Urban,1,Default
+54974,13140,85063,240,1,Salaried,Graduate,47,Single,Semiurban,1,Non-Default
+122309,14357,257793,240,0,Salaried,Not Graduate,39,Married,Semiurban,3,Default
+31371,68673,208117,300,1,Salaried,Not Graduate,44,Married,Rural,2,Non-Default
+60084,65633,487985,120,1,Salaried,Not Graduate,46,Single,Rural,0,Default
+76916,76943,359262,180,0,Self-Employed,Graduate,48,Single,Urban,2,Default
+88972,78258,134703,180,1,Self-Employed,Graduate,38,Married,Rural,2,Non-Default
+27984,12924,464841,120,1,Salaried,Not Graduate,64,Single,Urban,1,Default
+48039,69286,285796,300,1,Self-Employed,Graduate,56,Single,Urban,1,Non-Default
+100431,74071,178557,180,1,Self-Employed,Not Graduate,62,Married,Rural,1,Non-Default
+98691,57326,339220,300,1,Self-Employed,Graduate,49,Married,Rural,4,Non-Default
+73606,30651,303317,300,1,Salaried,Graduate,37,Married,Rural,4,Non-Default
+117665,70202,245877,240,1,Business,Not Graduate,24,Single,Semiurban,0,Non-Default
+120373,48777,356749,120,0,Business,Not Graduate,64,Single,Urban,1,Default
+39574,16994,396709,300,0,Business,Not Graduate,49,Married,Urban,3,Default
+149502,67263,351265,360,1,Salaried,Graduate,24,Single,Urban,1,Non-Default
+47733,59634,343577,120,1,Self-Employed,Not Graduate,30,Married,Rural,4,Non-Default
+17050,10800,93309,180,1,Self-Employed,Graduate,45,Single,Rural,1,Default
+124996,37823,379612,240,1,Salaried,Graduate,51,Married,Rural,4,Non-Default
+48933,63878,487470,180,1,Salaried,Not Graduate,23,Single,Rural,1,Default
+39951,18708,379437,180,1,Business,Graduate,22,Married,Rural,3,Non-Default
+47413,12819,408402,120,1,Business,Not Graduate,45,Single,Semiurban,0,Default
+127573,74905,481069,180,1,Salaried,Graduate,26,Single,Rural,3,Default
+137744,63870,350549,300,1,Business,Not Graduate,46,Married,Urban,4,Non-Default
+104431,9283,93527,180,0,Self-Employed,Graduate,28,Single,Rural,2,Default
+58001,30573,389371,240,1,Salaried,Graduate,55,Single,Urban,3,Non-Default
+82364,78707,443708,240,1,Salaried,Not Graduate,47,Married,Rural,1,Default
+139988,30933,274490,360,1,Self-Employed,Graduate,45,Single,Rural,0,Non-Default
+60028,5774,189883,240,1,Self-Employed,Not Graduate,38,Single,Urban,1,Non-Default
+146878,72055,143344,180,1,Self-Employed,Graduate,21,Single,Urban,1,Non-Default
+139343,10983,205344,240,1,Business,Graduate,59,Married,Urban,3,Non-Default
+143301,18133,273564,120,1,Salaried,Graduate,23,Married,Urban,0,Non-Default
+141295,14939,97153,240,1,Business,Not Graduate,24,Married,Semiurban,2,Non-Default
+49636,781,158042,300,1,Self-Employed,Not Graduate,61,Married,Urban,1,Non-Default
+39262,56700,104110,120,1,Business,Not Graduate,57,Married,Rural,0,Non-Default
+95435,27624,195051,360,1,Self-Employed,Not Graduate,35,Single,Rural,2,Non-Default
+143583,6823,291131,300,1,Business,Not Graduate,28,Single,Semiurban,1,Non-Default
+56844,18489,289173,180,1,Business,Graduate,58,Married,Urban,0,Non-Default
+79754,39961,78328,180,1,Self-Employed,Graduate,39,Single,Rural,3,Non-Default
+92129,29118,162911,180,1,Business,Not Graduate,46,Single,Semiurban,1,Non-Default
+55042,22263,325011,300,1,Salaried,Graduate,59,Single,Rural,1,Non-Default
+76665,13565,109234,300,1,Business,Graduate,30,Single,Semiurban,0,Non-Default
+131953,20354,337995,300,1,Business,Graduate,58,Married,Semiurban,1,Non-Default
+133533,42951,343423,120,1,Salaried,Graduate,34,Married,Urban,2,Non-Default
+88781,23648,298503,120,1,Self-Employed,Not Graduate,61,Single,Semiurban,1,Non-Default
+81262,50729,277135,180,1,Salaried,Graduate,39,Single,Rural,4,Non-Default
+61600,41971,123402,240,1,Business,Not Graduate,50,Married,Rural,2,Non-Default
+91898,18658,327593,180,1,Self-Employed,Not Graduate,25,Single,Urban,0,Non-Default
+45448,21253,388365,360,1,Business,Graduate,51,Single,Urban,2,Non-Default
+41172,64166,401224,120,1,Business,Not Graduate,27,Single,Semiurban,4,Default
+22657,48563,55451,300,1,Salaried,Graduate,39,Married,Urban,4,Default
+127855,26390,137178,120,0,Salaried,Graduate,51,Married,Rural,1,Default
+22906,51578,484532,300,1,Self-Employed,Graduate,59,Single,Rural,1,Default
+76413,79025,375905,360,1,Self-Employed,Not Graduate,44,Single,Urban,3,Non-Default
+69028,32658,286562,360,1,Self-Employed,Not Graduate,54,Single,Urban,2,Non-Default
+22287,6852,351014,120,1,Business,Not Graduate,43,Single,Urban,3,Default
+48660,2551,408710,300,1,Salaried,Graduate,60,Single,Semiurban,4,Default
+75504,71947,435893,360,1,Salaried,Graduate,26,Single,Semiurban,1,Default
+117979,61001,173765,180,0,Salaried,Graduate,58,Married,Rural,1,Default
+49701,49159,437025,180,1,Self-Employed,Not Graduate,61,Married,Semiurban,1,Default
+98300,51707,474089,300,1,Salaried,Graduate,56,Single,Semiurban,0,Default
+98560,33243,178389,120,1,Salaried,Graduate,47,Married,Semiurban,4,Non-Default
+58642,21800,239699,360,1,Salaried,Not Graduate,31,Single,Semiurban,1,Non-Default
+80160,75939,247227,120,1,Self-Employed,Not Graduate,25,Single,Rural,4,Non-Default
+32602,57828,337516,180,1,Salaried,Not Graduate,37,Married,Urban,1,Non-Default
+118320,7239,315786,360,1,Self-Employed,Graduate,27,Married,Rural,2,Non-Default
+103801,6710,310220,120,1,Salaried,Graduate,47,Single,Semiurban,4,Non-Default
+40931,21384,471217,240,1,Salaried,Graduate,35,Single,Urban,3,Default
+109377,21038,346208,300,1,Salaried,Not Graduate,33,Married,Urban,0,Non-Default
+44192,40846,275898,300,1,Self-Employed,Not Graduate,31,Married,Urban,3,Non-Default
+61542,67821,326266,240,1,Self-Employed,Not Graduate,46,Single,Rural,4,Non-Default
+142015,37991,468036,180,1,Salaried,Not Graduate,42,Single,Urban,1,Default
+57520,79057,118431,360,1,Business,Graduate,48,Single,Rural,4,Non-Default
+79772,6971,105745,300,1,Self-Employed,Graduate,44,Married,Rural,0,Non-Default
+65106,29139,100081,240,1,Self-Employed,Graduate,49,Single,Semiurban,4,Non-Default
+96121,77067,451927,240,1,Salaried,Graduate,29,Married,Semiurban,1,Default
+40559,37711,266204,180,0,Business,Graduate,62,Single,Urban,3,Default
+120595,6530,462009,180,1,Salaried,Graduate,24,Married,Urban,2,Default
+48742,11116,451415,120,0,Self-Employed,Graduate,38,Married,Semiurban,3,Default
+84669,65794,126253,300,0,Self-Employed,Graduate,63,Married,Rural,1,Default
+85831,282,348335,120,1,Salaried,Not Graduate,36,Married,Rural,1,Non-Default
+127217,79473,322355,240,1,Salaried,Not Graduate,53,Single,Semiurban,0,Non-Default
+56873,1898,161086,360,1,Business,Graduate,49,Married,Rural,4,Non-Default
+121532,4135,499962,360,1,Business,Not Graduate,59,Married,Semiurban,4,Default
+141267,6629,464758,180,1,Self-Employed,Graduate,30,Married,Semiurban,3,Default
+149092,65031,474528,360,0,Business,Graduate,29,Single,Urban,2,Default
+56755,33380,488458,360,1,Business,Not Graduate,51,Single,Urban,2,Default
+100956,17071,414115,360,1,Self-Employed,Graduate,48,Single,Semiurban,0,Default
